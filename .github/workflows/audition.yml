@@ -1,0 +1,23 @@
+name: Voice audition
+on:
+  push:
+    paths: ["reels/audition/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: render
+jobs:
+  audition:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 reels/audition.py 2>&1 | tee previews/auditions.log
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      - if: always()
+        run: |
+          git config user.name "renderer"
+          git config user.email "renderer@users.noreply.github.com"
+          git add -A previews
+          git commit -m "Voice audition samples" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break || sleep 5; done

@@ -79,7 +79,7 @@ def _trim(x):
 def tts(text,voice):
     """ElevenLabs text to speech, cached in voice_cache/ so a line is only ever paid for once."""
     os.makedirs("voice_cache",exist_ok=True)
-    h=hashlib.sha1(f"{voice['id']}|{voice.get('model','eleven_multilingual_v2')}|{text}".encode()).hexdigest()[:16]
+    h=hashlib.sha1(f"{voice['id']}|{voice.get('model','eleven_multilingual_v2')}|{voice.get('stability',.4)}|{voice.get('style',.35)}|{voice.get('speed',1.05)}|{text}".encode()).hexdigest()[:16]
     p=f"voice_cache/{h}.mp3"
     if not os.path.exists(p):
         if os.environ.get("FAKE_VOICE"):   # offline test: syllable-like placeholder, no network
@@ -89,7 +89,7 @@ def tts(text,voice):
             return x.astype(np.float32)
         key=os.environ["ELEVENLABS_API_KEY"]
         body=json.dumps({"text":text,"model_id":voice.get("model","eleven_multilingual_v2"),
-            "voice_settings":{"stability":voice.get("stability",.5),"similarity_boost":.8,"style":voice.get("style",.25),"use_speaker_boost":True}}).encode()
+            "voice_settings":{"stability":voice.get("stability",.4),"similarity_boost":voice.get("similarity",.75),"style":voice.get("style",.35),"speed":voice.get("speed",1.05),"use_speaker_boost":True}}).encode()
         rq=urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice['id']}?output_format=mp3_44100_128",data=body,
             headers={"xi-api-key":key,"Content-Type":"application/json","Accept":"audio/mpeg"})
         try: data=urllib.request.urlopen(rq,timeout=90).read()
