@@ -45,7 +45,11 @@
   }
  ],
  "voice": {
-  "id": "FGY2WhTYpPnrIDTdsKH5"
+  "id": "cgSgspJ2msm6clMCkdW9",
+  "name": "Jessica",
+  "stability": 0.4,
+  "style": 0.2,
+  "speed": 1.0
  },
  "style": "bright",
  "out": "previews/checkpoints.mp4"
