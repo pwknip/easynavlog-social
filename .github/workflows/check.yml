@@ -1,0 +1,16 @@
+name: Check setup
+on:
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instagram token
+        run: python3 check.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      - name: GitHub token for renewals
+        run: gh secret list --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ secrets.SECRETS_PAT }}
