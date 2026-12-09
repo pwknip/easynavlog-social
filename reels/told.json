@@ -1,0 +1,43 @@
+{
+ "bpm": 84,
+ "seed": 8,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Worked on your airplane's own charts.",
+   "sub": "Not a template with blanks.",
+   "dur": 2.8
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/told-tiles.png",
+   "caption": "Takeoff and landing distances.",
+   "dur": 5.4,
+   "crop": [
+    0,
+    0,
+    702,
+    445
+   ]
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/home.png",
+   "caption": "Weight and balance, with a warning.",
+   "dur": 4.2,
+   "crop": [
+    60,
+    60,
+    1260,
+    1620
+   ]
+  },
+  {
+   "kind": "end",
+   "text": "Do the math.\nCheck the math.",
+   "sub": "It warns when a weight cannot apply",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5
+  }
+ ]
+}

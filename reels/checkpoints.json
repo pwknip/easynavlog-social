@@ -1,0 +1,43 @@
+{
+ "bpm": 92,
+ "seed": 3,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Checkpoints you can actually see?",
+   "sub": "Not a fix that only exists on a GPS.",
+   "dur": 2.8
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/checkpoints.png",
+   "caption": "Highway crossings, towns, lakes, small airports.",
+   "dur": 5.2,
+   "crop": [
+    0,
+    0,
+    1076,
+    1290
+   ]
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/home.png",
+   "caption": "Tap Suggest and they land along your course.",
+   "dur": 4.2,
+   "crop": [
+    60,
+    60,
+    1260,
+    1620
+   ]
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5
+  }
+ ]
+}

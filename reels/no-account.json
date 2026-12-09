@@ -1,0 +1,55 @@
+{
+ "bpm": 92,
+ "seed": 7,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Still filling out your navlog by hand?",
+   "sub": "Here is a faster way.",
+   "dur": 2.8
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/home.png",
+   "caption": "Type a route. Pick your airplane.",
+   "dur": 4.5,
+   "crop": [
+    60,
+    60,
+    1260,
+    1620
+   ]
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/checkpoints.png",
+   "caption": "Tap Suggest. Checkpoints you can see.",
+   "dur": 5,
+   "crop": [
+    0,
+    0,
+    1076,
+    1290
+   ]
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/airspace.png",
+   "caption": "See your flight against the airspace.",
+   "dur": 4.5
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/windtriangle.png",
+   "caption": "Every leg worked like an E6B.",
+   "dur": 4.5
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5
+  }
+ ]
+}

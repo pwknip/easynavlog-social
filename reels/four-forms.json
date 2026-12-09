@@ -1,0 +1,25 @@
+{
+ "bpm": 96,
+ "seed": 9,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Every school has its own navlog.",
+   "sub": "Same flight, different form.",
+   "dur": 2.8
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/four-forms.png",
+   "caption": "Standard, Kalamazoo, Melbourne, Farmingdale.",
+   "dur": 6
+  },
+  {
+   "kind": "end",
+   "text": "Send us\nyour form.",
+   "sub": "We build the layout",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5
+  }
+ ]
+}

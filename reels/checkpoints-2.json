@@ -1,0 +1,37 @@
+{
+ "bpm": 102,
+ "seed": 15,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Pilotage, made easier.",
+   "sub": "Pick checkpoints you can see.",
+   "dur": 2.8
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/checkpoints.png",
+   "caption": "Drag them. Star the ones you use.",
+   "dur": 5.4,
+   "crop": [
+    0,
+    0,
+    1076,
+    1290
+   ]
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/windtriangle.png",
+   "caption": "Then work every leg.",
+   "dur": 4.4
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5
+  }
+ ]
+}
