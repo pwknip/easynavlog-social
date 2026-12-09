@@ -1,0 +1,95 @@
+{
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "seed": 42,
+ "scenes": [
+  {
+   "kind": "quiz",
+   "text": "5,500 ft down to a 1,500 ft airport. Where do you start down?",
+   "art": "rows",
+   "a": [
+    [
+     "Altitude to lose",
+     "4,000 ft"
+    ],
+    [
+     "Descent rate",
+     "500 ft/min"
+    ],
+    [
+     "Groundspeed",
+     "100 kt"
+    ]
+   ],
+   "dur": 3.5,
+   "say": "[question] You're at fifty five hundred feet, the airport is at fifteen hundred, and you want to descend at five hundred feet a minute, doing a hundred knots over the ground. How far out do you start down?"
+  },
+  {
+   "kind": "text",
+   "tag": "STEP 1",
+   "text": "4,000 ÷ 500 = 8 min",
+   "sub": "Time to lose the altitude",
+   "dur": 3,
+   "say": "Four thousand feet to lose, at five hundred a minute, takes eight minutes."
+  },
+  {
+   "kind": "text",
+   "text": "8 min × 1.7 NM/min",
+   "sub": "100 kt is about 1.7 NM every minute",
+   "dur": 3,
+   "say": "[pause] A hundred knots is about one point seven miles a minute. Eight minutes of that is about thirteen miles."
+  },
+  {
+   "kind": "text",
+   "text": "Check: 3 NM per 1,000 ft",
+   "sub": "4 × 3 = 12 NM. Rule of thumb, not an FAA rule.",
+   "dur": 3.5,
+   "say": "A quick check: three miles per thousand feet gives you twelve. It's a rule of thumb, not an FAA rule, but it tells you your math is close."
+  },
+  {
+   "kind": "faa",
+   "quote": "For a typical idle power descent, the top of descent (TOD), point A in figure 16-14, is determined by altitude, adjusted for wind.",
+   "cite": "Airplane Flying Handbook, FAA-H-8083-3C (2021), Chapter 16, Descent Planning (jet airplanes)",
+   "dur": 4,
+   "say": "The Airplane Flying Handbook says the top of descent is determined by altitude, adjusted for wind. That passage is about jets, but the planning idea is the same."
+  },
+  {
+   "kind": "fig",
+   "img": "reels/figs/afh-16-14-descent-profile.png",
+   "cite": "AFH, Figure 16-14. Typical descent profile.",
+   "sub": "Plan the top of descent",
+   "dur": 3.5,
+   "say": "Point A is where you start down. Plan it ahead, so you're never chasing the airport."
+  },
+  {
+   "kind": "fig",
+   "img": "reels/figs/phak-16-26b-climb-table.png",
+   "cite": "PHAK, Figure 11-26. Fuel time distance climb.",
+   "sub": "Check your POH",
+   "dur": 4.5,
+   "say": "One more thing. Your P O H often has a time, distance, and fuel table for climb and descent, like this climb table from the handbook. If yours does, use it. Your navlog can account for that, too."
+  },
+  {
+   "kind": "answer",
+   "text": "About 13 NM out",
+   "sub": "Write the top of descent on your navlog.",
+   "dur": 3,
+   "say": "So start down about thirteen miles out. Write the top of descent on your navlog."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Study aid only. Train with your CFI. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
+  }
+ ],
+ "out": "previews/lesson-descent.mp4"
+}
