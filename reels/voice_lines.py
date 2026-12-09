@@ -18,3 +18,14 @@ VOICE={
 "checkpoints-2":["Pilotage, made easier. Pick checkpoints you can see.","Drag them. Star the ones you use.","Then work every leg.",END],
 "layouts-ask":["Which navlog does your program use? Tell us in the comments.","We add layouts as students send them in.","Send us your form. Direct message a photo of the blank sheet."],
 }
+
+# Audio tags for eleven_v4 (delivery direction). Hook gets [thoughtful] or [question], the middle breathes, the sign-off is [happy, helpful].
+def _tag():
+    for slug,lines in VOICE.items():
+        for i,l in enumerate(lines):
+            if l.startswith("["): continue
+            last=i==len(lines)-1
+            if last: lines[i]="[happy, helpful] "+l
+            elif i==0: lines[i]=("[question] " if "?" in l.split(".")[0] else "[thoughtful] ")+l
+            elif i==2: lines[i]="[pause] "+l
+_tag()

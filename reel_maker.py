@@ -88,8 +88,11 @@ def tts(text,voice,prev=None,nxt=None):
             x=(np.sin(2*np.pi*140*t)+.5*np.sin(2*np.pi*280*t)+.25*np.sin(2*np.pi*560*t))*env*.3
             return x.astype(np.float32)
         key=os.environ["ELEVENLABS_API_KEY"]
+        v4=voice.get("model","").startswith(("eleven_v3","eleven_v4"))
+        vset={"stability":voice.get("stability",.5),"similarity_boost":voice.get("similarity",.75)} if v4 else None
+        if v4: prev=nxt=None   # v3/v4 take direction from audio tags, no style/speed/context params
         body=json.dumps({"text":text,"model_id":voice.get("model","eleven_multilingual_v2"),
-            "voice_settings":{"stability":voice.get("stability",.4),"similarity_boost":voice.get("similarity",.75),"style":voice.get("style",.35),"speed":voice.get("speed",1.05),"use_speaker_boost":True},**({"previous_text":prev} if prev else {}),**({"next_text":nxt} if nxt else {})}).encode()
+            "voice_settings":vset if v4 else{"stability":voice.get("stability",.4),"similarity_boost":voice.get("similarity",.75),"style":voice.get("style",.35),"speed":voice.get("speed",1.05),"use_speaker_boost":True},**({"previous_text":prev} if prev else {}),**({"next_text":nxt} if nxt else {})}).encode()
         rq=urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice['id']}?output_format=mp3_44100_128",data=body,
             headers={"xi-api-key":key,"Content-Type":"application/json","Accept":"audio/mpeg"})
         try: data=urllib.request.urlopen(rq,timeout=90).read()
