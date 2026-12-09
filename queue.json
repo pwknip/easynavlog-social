@@ -102,5 +102,95 @@
     ],
     "caption": "We add school navlog layouts as students send them in. Melbourne, Kalamazoo, Farmingdale, Daytona, Lafayette, Dubuque and Grand Forks are live today.\n\nSend us a photo of your program's blank navlog and we will build it. Layouts are named by city, with no school names or logos.\n\nWhich program do you fly at? Comment below.\n\n#collegiateaviation #flightschool #aviationstudent #studentpilot #futurepilot",
     "approved": true
+  },
+  {
+    "id": "2026-12-29-product",
+    "publish_at": "2026-12-29T19:30:00-05:00",
+    "files": [
+      "2026-12-29-product.jpg"
+    ],
+    "caption": "Higher is not always faster.\n\nThe Best button in EasyNavLog compares every legal cruising altitude for your route using the winds aloft forecast, with climb time and fuel included, and shows headwind or tailwind and temperature at each level.\n\nIt compares wind only, so check it against your airplane's own performance.\n\neasynavlog.com\n\n#flighttraining #studentpilot #crosscountry #flightplanning #aviationstudent",
+    "approved": false
+  },
+  {
+    "id": "2026-12-30-lesson",
+    "publish_at": "2026-12-30T19:30:00-05:00",
+    "files": [
+      "2026-12-30-lesson.jpg"
+    ],
+    "caption": "Cruising altitudes, by magnetic course.\n\nIFR (14 CFR 91.179): course 0 to 179, odd thousands. Course 180 to 359, even thousands.\n\nVFR (14 CFR 91.159), more than 3,000 feet above the surface: course 0 to 179, odd thousands plus 500. Course 180 to 359, even thousands plus 500.\n\nUse the magnetic course, not the heading.\n\n#cfi #studentpilot #groundschool #flighttraining #privatepilot",
+    "approved": false
+  },
+  {
+    "id": "2026-12-31-product",
+    "publish_at": "2026-12-31T19:30:00-05:00",
+    "files": [
+      "2026-12-31-product.jpg"
+    ],
+    "caption": "Turn on top of climb and top of descent as checkpoints in EasyNavLog.\n\nThey are placed from your airplane's actual climb and descent, show up on the navlog and the map, and are named after something on the ground under them so you have something to look for out the window.\n\nHappy new year, and fly safe.\n\neasynavlog.com\n\n#flighttraining #studentpilot #aviationstudent #navlog #pilotlife",
+    "approved": false
+  },
+  {
+    "id": "2027-01-03-lesson",
+    "publish_at": "2027-01-03T19:30:00-05:00",
+    "files": [
+      "2027-01-03-lesson.jpg"
+    ],
+    "caption": "A quick wind correction check you can do in your head.\n\nDivide your TAS by 60 to get miles per minute. Divide the crosswind component by that number. The result is close to your wind correction angle in degrees.\n\n10 knots of crosswind at 100 knots TAS: 10 divided by 1.7 is about 6 degrees.\n\nIt is an estimate for sanity checking. Work the full wind triangle for your navlog.\n\n#cfi #studentpilot #groundschool #flighttraining #checkride",
+    "approved": false
+  },
+  {
+    "id": "2027-01-04-product",
+    "publish_at": "2027-01-04T19:30:00-05:00",
+    "files": [
+      "2027-01-04-product.jpg"
+    ],
+    "caption": "Filing IFR?\n\nWhen the FAA publishes a preferred route between your departure and destination, EasyNavLog shows it, with notes on altitudes, aircraft type and equipment, so you can drop it into your plan.\n\nAlways confirm against the current chart supplement, your briefing and ATC.\n\neasynavlog.com\n\n#instrumentrating #ifr #flighttraining #cfii #aviationstudent",
+    "approved": false
+  },
+  {
+    "id": "2027-01-05-form",
+    "publish_at": "2027-01-05T19:30:00-05:00",
+    "files": [
+      "2027-01-05-form.jpg"
+    ],
+    "caption": "Be honest: what part of your school's navlog do you still do by hand?\n\nWind triangles? Fuel? Checkpoint times? Weight and balance?\n\nTell us in the comments. We build EasyNavLog around what student pilots actually do, and we are adding school layouts as students send them in.\n\n#studentpilot #flightschool #collegiateaviation #aviationstudent #flighttraining",
+    "approved": false
+  },
+  {
+    "id": "2027-01-07-lesson",
+    "publish_at": "2027-01-07T19:30:00-05:00",
+    "files": [
+      "2027-01-07-lesson.jpg"
+    ],
+    "caption": "Density altitude, the quick version.\n\nStandard temperature is 15 C at sea level, falling about 2 C per 1,000 feet. Density altitude is roughly pressure altitude plus 120 feet for every degree Celsius your outside air temperature is above standard.\n\nHot, high and humid means longer takeoff rolls and weaker climbs. Use your POH charts for the real numbers.\n\n#cfi #studentpilot #groundschool #flighttraining #checkride",
+    "approved": false
+  },
+  {
+    "id": "2027-01-08-product",
+    "publish_at": "2027-01-08T19:30:00-05:00",
+    "files": [
+      "2027-01-08-product.jpg"
+    ],
+    "caption": "Save your airplane once, then reuse it for every flight.\n\nEasyNavLog keeps your aircraft, waypoints and saved flights together, can reverse a route in one tap, and lets you share a flight with a link.\n\nStandard VFR and IFR navlogs are free. School layouts are part of Pro, with a 14 day free trial.\n\neasynavlog.com\n\n#flighttraining #studentpilot #aviationstudent #cfi #flightplanning",
+    "approved": false
+  },
+  {
+    "id": "2027-01-10-lesson",
+    "publish_at": "2027-01-10T19:30:00-05:00",
+    "files": [
+      "2027-01-10-lesson.jpg"
+    ],
+    "caption": "A time check that works in flight.\n\nGroundspeed divided by 10 gives you the miles covered in six minutes. At 110 knots groundspeed, that is 11 miles every six minutes, or about 2 miles per minute.\n\nIf your next checkpoint is not showing up when the clock says it should, that is your cue to recheck your heading and your groundspeed, not to keep hoping.\n\n#cfi #studentpilot #crosscountry #flighttraining #pilotlife",
+    "approved": false
+  },
+  {
+    "id": "2027-01-11-form",
+    "publish_at": "2027-01-11T19:30:00-05:00",
+    "files": [
+      "2027-01-11-form.jpg"
+    ],
+    "caption": "Instructors: does your program hand students its own navlog form?\n\nSend us a photo of the blank form and we will build the layout for EasyNavLog. Layouts are named by city, with no school names or logos.\n\nLive now: Melbourne, Kalamazoo, Farmingdale, Daytona, Lafayette, Dubuque and Grand Forks.\n\n#cfi #cfii #flightinstructor #flightschool #collegiateaviation",
+    "approved": false
   }
 ]
