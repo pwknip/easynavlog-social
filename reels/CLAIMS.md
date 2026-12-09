@@ -35,3 +35,4 @@ and that are already in this repo's posts. When unsure, leave it out.
 - Do not run reel_maker or topup in a way that renders locally; topup only writes reels/pending/<id>.json and the queue entry. The render workflow (needs the ELEVENLABS_API_KEY secret) makes the mp4 a few minutes after the push.
 - validate.py accepts a queued mp4 that does not exist yet only when its pending spec exists. After pushing, wait about 10 minutes, `git pull`, and check reels/render.log for OK (a FAIL line means fix and re-push).
 - Voice settings live in reels/voice.json (Lyan, eleven_v4, stability 0.5, similarity 0.74). Do not change them.
+- Pronunciation: spell tricky aviation words for the voice. METAR is written "MEE-tars" in spoken lines (the voice mispronounced "METARs"). Check other new jargon (MOAs, NOTAMs, TFRs) by listening before queueing.
