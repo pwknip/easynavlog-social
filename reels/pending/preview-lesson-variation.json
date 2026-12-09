@@ -1,0 +1,55 @@
+{
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "seed": 29,
+ "scenes": [
+  {
+   "kind": "quiz",
+   "text": "True course 090. Variation 10° west. What’s your magnetic course?",
+   "art": "compass",
+   "a": [
+    10,
+    "TC 090°"
+   ],
+   "dur": 3.5,
+   "say": "[question] Your true course is zero nine zero, and the variation is ten degrees west. What's your magnetic course?"
+  },
+  {
+   "kind": "faa",
+   "quote": "Remember, if variation is west, add; if east, subtract.",
+   "cite": "Pilot’s Handbook of Aeronautical Knowledge, FAA-H-8083-25C (2023), Chapter 16, Variation",
+   "sub": "East is least, west is best.",
+   "dur": 3,
+   "say": "The handbook's memory aid is east is least, west is best. This is west variation, so you add."
+  },
+  {
+   "kind": "text",
+   "text": "090° + 10° = 100°",
+   "sub": "West variation: add",
+   "dur": 3,
+   "say": "[pause] Zero nine zero plus ten is one hundred degrees magnetic."
+  },
+  {
+   "kind": "answer",
+   "text": "100° magnetic",
+   "sub": "10° east instead? Subtract: 080°.",
+   "dur": 3,
+   "say": "If it were ten degrees east, you'd subtract and get zero eight zero. And read the variation off your chart, because it changes by place."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Study aid only. Train with your CFI. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
+  }
+ ],
+ "out": "previews/lesson-variation.mp4"
+}

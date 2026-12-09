@@ -123,7 +123,7 @@ def mix(total,voice_arr,spec):
         d=np.maximum(d,np.roll(d,int(.12*SR)))   # release tail
         duck=d
     m=house2.render(spec.get("style","bright"),spec.get("seed",3),total,duck)[:,0]
-    out=m*.55
+    out=m*.42
     if voice_arr is not None:
         n=min(len(out),len(voice_arr)); out[:n]+=voice_arr[:n]*1.0
     out=np.tanh(out*1.1)*.92

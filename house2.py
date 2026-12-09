@@ -3,9 +3,9 @@ import numpy as np, wave, sys
 from house import *
 
 CFG = {
- "classic": dict(bpm=124, prog=[(57,"m7"),(53,"M7"),(48,"M7"),(55,"7")], arp=[0,1,2,3,2,1,2,3], cut=3000),
- "deep":    dict(bpm=122, prog=[(50,"m7"),(46,"M7"),(43,"m7"),(45,"7")], arp=[0,2,1,3,2,1,3,2], cut=1800),
- "bright":  dict(bpm=126, prog=[(60,"M7"),(57,"m7"),(53,"M7"),(55,"7")], arp=[0,1,2,3,3,2,1,2], cut=4500),
+ "classic": dict(bpm=124, prog=[(57,"m7"),(53,"M7"),(48,"M7"),(55,"7")], arp=[0,1,2,3,2,1,2,3], cut=1700),
+ "deep":    dict(bpm=122, prog=[(50,"m7"),(46,"M7"),(43,"m7"),(45,"7")], arp=[0,2,1,3,2,1,3,2], cut=1400),
+ "bright":  dict(bpm=126, prog=[(60,"M7"),(57,"m7"),(53,"M7"),(55,"7")], arp=[0,1,2,3,3,2,1,2], cut=2000),
 }
 BARS = 28
 VOX = False
@@ -89,9 +89,9 @@ def render(style="classic", seed=3, total_s=None, duck=None):
             if sec in ("drop","break"):
                 for s in range(4):
                     idx = C["arp"][(q*4+s)%8]
-                    note = prog[0]+24+ch[idx%4]
+                    note = prog[0]+12+ch[idx%4]
                     nn = int(step*2.2*SR)
-                    put(lead, pluck(midi(note), nn, C["cut"]), tb+s*step, .13 if sec=="drop" else .10)
+                    put(lead, pluck(midi(note), nn, C["cut"]), tb+s*step, .07 if sec=="drop" else .05)
         # vocal chops / held oohs
         if VOX and sec == "drop":
             for k,(sp,ln,iv,vw) in enumerate([(0,3,0,"o"),(3,2,2,"a"),(6,3,1,"o"),(10,2,3,"e"),(12,4,2,"a")]):
@@ -107,7 +107,7 @@ def render(style="classic", seed=3, total_s=None, duck=None):
             for sp in ((3,6,10,13) if sec=="drop" else (6,14)):
                 nn = int(step*1.8*SR); snd = np.zeros(nn)
                 for iv in ch: snd += saw(midi(prog[0]+12+iv), nn, (0,.08,-.08))
-                put(stabs, fast_lp(snd, 2600)*adsr(nn,.003,.1,.35,.04)*.13, t0+sp*step)
+                put(stabs, fast_lp(snd, 1800)*adsr(nn,.003,.1,.35,.04)*.10, t0+sp*step)
         # pad (always after intro), longer when break
         if b%2==0 and b>=2:
             nb = int(bar*2*SR); snd = np.zeros(nb)
@@ -132,7 +132,7 @@ def render(style="classic", seed=3, total_s=None, duck=None):
         if b in ((12, 24) if total_s is None else (be,)):
             n = int(2.2*SR); put(fx, fast_hp(rng.standard_normal(n),5000)*np.exp(-np.arange(n)/SR*2.2)*.35, t0)
     voxb = delay(voxb, beat*.75, .35, 4)
-    lead = delay(lead, beat*.75)
+    lead = delay(lead, beat*.75, .25, 3)
     stabs = delay(stabs, beat*.75, .3, 3)
     sc = np.convolve(1-.75*np.clip(kd,0,1), np.ones(200)/200, mode="same")
     bass = fast_lp(bass, 320)
