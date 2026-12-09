@@ -253,6 +253,15 @@
     "approved": true
   },
   {
+    "id": "2026-12-24-reel-plan-eta",
+    "publish_at": "2026-12-24T12:30:00-05:00",
+    "files": [
+      "2026-12-24-reel-plan-eta.mp4"
+    ],
+    "caption": "You are 27 miles from the next checkpoint at 90 knots groundspeed. When do you cross it?\n\nAnswer: 18 minutes. Distance divided by groundspeed gives hours, then multiply by 60. The handbook gives the same formula. If you are climbing first, take the climb time and distance from your POH, then use this for the cruise.\n\nSave this for your next ground lesson, or send it to a classmate. Study aid only. Train with your CFI. \n\n#studentpilot #flighttraining #navigation #privatepilot #crosscountry",
+    "approved": true
+  },
+  {
     "id": "2026-12-24-product",
     "publish_at": "2026-12-24T19:30:00-05:00",
     "files": [
@@ -280,6 +289,24 @@
     "approved": true
   },
   {
+    "id": "2026-12-28-reel-plan-variation",
+    "publish_at": "2026-12-28T12:30:00-05:00",
+    "files": [
+      "2026-12-28-reel-plan-variation.mp4"
+    ],
+    "caption": "True course 090, variation 10 degrees west. What is your magnetic course?\n\nAnswer: 100. East is least, west is best, so west variation gets added. Read the variation off the isogonic lines on your chart, because it changes by place.\n\nSave this for your next ground lesson, or send it to a classmate. Study aid only. Train with your CFI. \n\n#studentpilot #flighttraining #navigation #privatepilot #checkride",
+    "approved": true
+  },
+  {
+    "id": "2026-12-29-reel-plan-windleft",
+    "publish_at": "2026-12-29T12:30:00-05:00",
+    "files": [
+      "2026-12-29-reel-plan-windleft.mp4"
+    ],
+    "caption": "The wind is coming from your left. Do you point left or right of your course?\n\nAnswer: left, into the wind. With a course of north, 25 knots from the west and 100 knots of airspeed, that is about 15 degrees of correction and about 97 knots over the ground. Your navlog works it out for every leg.\n\nSave this for your next ground lesson, or send it to a classmate. Study aid only. Train with your CFI. \n\n#studentpilot #flighttraining #windtriangle #privatepilot #crosscountry",
+    "approved": true
+  },
+  {
     "id": "2026-12-29-product",
     "publish_at": "2026-12-29T19:30:00-05:00",
     "files": [
@@ -289,12 +316,30 @@
     "approved": true
   },
   {
+    "id": "2026-12-30-reel-plan-deviation",
+    "publish_at": "2026-12-30T12:30:00-05:00",
+    "files": [
+      "2026-12-30-reel-plan-deviation.mp4"
+    ],
+    "caption": "Your magnetic heading is 060. What do you steer by the compass?\n\nAnswer: 057 on the example card from the handbook. Deviation is different for every airplane and changes with heading, so use the card in yours.\n\nSave this for your next ground lesson, or send it to a classmate. Study aid only. Train with your CFI. \n\n#studentpilot #flighttraining #navigation #privatepilot #checkride",
+    "approved": true
+  },
+  {
     "id": "2026-12-30-lesson",
     "publish_at": "2026-12-30T19:30:00-05:00",
     "files": [
       "2026-12-30-lesson.jpg"
     ],
     "caption": "Cruising altitudes, by magnetic course.\n\nIFR (14 CFR 91.179): course 0 to 179, odd thousands. Course 180 to 359, even thousands.\n\nVFR (14 CFR 91.159), more than 3,000 feet above the surface: course 0 to 179, odd thousands plus 500. Course 180 to 359, even thousands plus 500.\n\nUse the magnetic course, not the heading.\n\n#cfi #studentpilot #groundschool #flighttraining #privatepilot",
+    "approved": true
+  },
+  {
+    "id": "2026-12-31-reel-plan-order",
+    "publish_at": "2026-12-31T12:30:00-05:00",
+    "files": [
+      "2026-12-31-reel-plan-order.mp4"
+    ],
+    "caption": "True course, wind, variation, deviation. What order do you apply them in?\n\nAnswer: wind first, then variation, then deviation. TC to TH to MH to CH, the same order as every navlog.\n\nSave this for your next ground lesson, or send it to a classmate. Study aid only. Train with your CFI. \n\n#studentpilot #flighttraining #navigation #privatepilot #checkride",
     "approved": true
   },
   {
@@ -316,12 +361,30 @@
     "approved": true
   },
   {
+    "id": "2027-01-04-reel-plan-descent",
+    "publish_at": "2027-01-04T12:30:00-05:00",
+    "files": [
+      "2027-01-04-reel-plan-descent.mp4"
+    ],
+    "caption": "You are at 5,500 feet, the airport is at 1,500, you want 500 feet a minute and you are doing 100 knots over the ground. Where do you start down?\n\nAnswer: about 13 nautical miles out. The 3 miles per 1,000 feet check gives 12, but that is a rule of thumb, not an FAA rule. Your POH often has a time, distance and fuel chart for descent, so use yours.\n\nSave this for your next ground lesson, or send it to a classmate. Study aid only. Train with your CFI. \n\n#studentpilot #flighttraining #crosscountry #privatepilot #descent",
+    "approved": true
+  },
+  {
     "id": "2027-01-04-product",
     "publish_at": "2027-01-04T19:30:00-05:00",
     "files": [
       "2027-01-04-product.jpg"
     ],
     "caption": "Filing IFR?\n\nWhen the FAA publishes a preferred route between your departure and destination, EasyNavLog shows it, with notes on altitudes, aircraft type and equipment, so you can drop it into your plan.\n\nAlways confirm against the current chart supplement, your briefing and ATC.\n\neasynavlog.com\n\n#instrumentrating #ifr #flighttraining #cfii #aviationstudent",
+    "approved": true
+  },
+  {
+    "id": "2027-01-05-reel-plan-late",
+    "publish_at": "2027-01-05T12:30:00-05:00",
+    "files": [
+      "2027-01-05-reel-plan-late.mp4"
+    ],
+    "caption": "You planned 6 minutes to the first checkpoint, 10 miles out, and hit it at 7. What now?\n\nAnswer: work out your real groundspeed, about 86 knots, so the last 40 miles takes about 28 minutes, not 24. Update your ETAs and check your fuel.\n\nSave this for your next ground lesson, or send it to a classmate. Study aid only. Train with your CFI. \n\n#studentpilot #flighttraining #navigation #privatepilot #crosscountry",
     "approved": true
   },
   {
@@ -334,12 +397,39 @@
     "approved": true
   },
   {
+    "id": "2027-01-06-reel-plan-fuel",
+    "publish_at": "2027-01-06T12:30:00-05:00",
+    "files": [
+      "2027-01-06-reel-plan-fuel.mp4"
+    ],
+    "caption": "Your trip is 2 hours 10 minutes, you burn 9 gallons an hour, and it is day VFR. What is the minimum fuel you can legally start with?\n\nAnswer: 24 gallons under 14 CFR 91.151, which is the legal minimum and not a plan. Plan for taxi and climb too. Your POH has a climb chart for that.\n\nSave this for your next ground lesson, or send it to a classmate. Study aid only. Train with your CFI. \n\n#studentpilot #flighttraining #fuelplanning #privatepilot #checkride",
+    "approved": true
+  },
+  {
+    "id": "2027-01-07-reel-plan-haze",
+    "publish_at": "2027-01-07T12:30:00-05:00",
+    "files": [
+      "2027-01-07-reel-plan-haze.mp4"
+    ],
+    "caption": "You picked one checkpoint and it is lost in haze. Now what?\n\nAnswer: never rely on a single checkpoint. Pick several prominent ones, bracket your course with features on each side, and if you miss one, look for the next while holding your heading.\n\nSave this for your next ground lesson, or send it to a classmate. Study aid only. Train with your CFI. \n\n#studentpilot #flighttraining #pilotage #privatepilot #crosscountry",
+    "approved": true
+  },
+  {
     "id": "2027-01-07-lesson",
     "publish_at": "2027-01-07T19:30:00-05:00",
     "files": [
       "2027-01-07-lesson.jpg"
     ],
     "caption": "Density altitude, the quick version.\n\nStandard temperature is 15 C at sea level, falling about 2 C per 1,000 feet. Density altitude is roughly pressure altitude plus 120 feet for every degree Celsius your outside air temperature is above standard.\n\nHot, high and humid means longer takeoff rolls and weaker climbs. Use your POH charts for the real numbers.\n\n#cfi #studentpilot #groundschool #flighttraining #checkride",
+    "approved": true
+  },
+  {
+    "id": "2027-01-08-reel-plan-windsaloft",
+    "publish_at": "2027-01-08T12:30:00-05:00",
+    "files": [
+      "2027-01-08-reel-plan-windsaloft.mp4"
+    ],
+    "caption": "The winds aloft forecast says 1709+06 at 6,000 feet. Which way is it coming from and how strong?\n\nAnswer: 170 degrees true at 9 knots, 6 degrees Celsius. 9900 means light and variable. Always get an official weather briefing.\n\nSave this for your next ground lesson, or send it to a classmate. Study aid only. Train with your CFI. \n\n#studentpilot #weather #flighttraining #privatepilot #windsaloft",
     "approved": true
   },
   {
