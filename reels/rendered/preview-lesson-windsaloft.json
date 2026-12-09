@@ -7,7 +7,7 @@
   "similarity": 0.74
  },
  "style": "bright",
- "seed": 34,
+ "seed": 10,
  "scenes": [
   {
    "kind": "quiz",
@@ -21,6 +21,14 @@
    ],
    "dur": 3.5,
    "say": "[question] The winds aloft forecast says one seven zero nine, plus zero six, at six thousand feet. Where's the wind coming from, and how strong is it?"
+  },
+  {
+   "kind": "fig",
+   "img": "reels/figs/awh-27-1-winds.png",
+   "cite": "Aviation Weather Handbook, Figure 27-1. FB Wind and Temperature Aloft display.",
+   "sub": "Barbs show direction and speed",
+   "dur": 3.5,
+   "say": "Here's how the forecast looks on the Aviation Weather Center's map. But your navlog needs the numbers, so let's decode them."
   },
   {
    "kind": "faa",

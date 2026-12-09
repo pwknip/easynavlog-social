@@ -7,7 +7,7 @@
   "similarity": 0.74
  },
  "style": "bright",
- "seed": 29,
+ "seed": 19,
  "scenes": [
   {
    "kind": "quiz",
@@ -18,7 +18,22 @@
     "TC 090°"
    ],
    "dur": 3.5,
-   "say": "[question] Your true course is zero nine zero, and the variation is ten degrees west. What's your magnetic course?"
+   "say": "[question] Your true course is oh nine oh, and the variation is ten degrees west. What's your magnetic course?"
+  },
+  {
+   "kind": "fig",
+   "img": "reels/figs/phak-16-9-isogonic.png",
+   "cite": "PHAK, Figure 16-9. Isogonic lines connect points of equal variation.",
+   "sub": "Find your route on the chart",
+   "dur": 3.5,
+   "say": "Variation comes from the isogonic lines on your chart. Find the one nearest your route, and read the number."
+  },
+  {
+   "kind": "fig",
+   "img": "reels/figs/phak-16-10-variation.png",
+   "cite": "PHAK, Figure 16-10. Effect of variation on the compass.",
+   "dur": 3.5,
+   "say": "East variation puts magnetic north to the east of true north. West variation puts it to the west."
   },
   {
    "kind": "faa",
@@ -33,14 +48,14 @@
    "text": "090° + 10° = 100°",
    "sub": "West variation: add",
    "dur": 3,
-   "say": "[pause] Zero nine zero plus ten is one hundred degrees magnetic."
+   "say": "[pause] Oh nine oh plus ten is one hundred degrees magnetic."
   },
   {
    "kind": "answer",
    "text": "100° magnetic",
    "sub": "10° east instead? Subtract: 080°.",
    "dur": 3,
-   "say": "If it were ten degrees east, you'd subtract and get zero eight zero. And read the variation off your chart, because it changes by place."
+   "say": "If it were ten degrees east, you'd subtract and get oh eight oh. And read the variation off your chart, because it changes by place."
   },
   {
    "kind": "end",
