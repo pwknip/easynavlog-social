@@ -7,7 +7,7 @@
   "similarity": 0.74
  },
  "style": "bright",
- "seed": 7,
+ "seed": 45,
  "scenes": [
   {
    "kind": "quiz",
@@ -68,11 +68,12 @@
    "say": "Point A is where you start down. Plan it ahead, so you're never chasing the airport."
   },
   {
-   "kind": "text",
-   "text": "Check your POH",
-   "sub": "Many POHs list time, distance and fuel for climb and descent. Use yours if it has them.",
-   "dur": 4,
-   "say": "One more thing. Your P O H often has a time, distance, and fuel table for climb and descent. If yours does, use it. Your navlog can account for that, too."
+   "kind": "fig",
+   "img": "reels/figs/phak-16-26b-climb-table.png",
+   "cite": "PHAK, Figure 11-26. Fuel time distance climb.",
+   "sub": "Check your POH",
+   "dur": 4.5,
+   "say": "One more thing. Your P O H often has a time, distance, and fuel table for climb and descent, like this climb table from the handbook. If yours does, use it. Your navlog can account for that, too."
   },
   {
    "kind": "answer",
