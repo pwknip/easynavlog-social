@@ -76,10 +76,10 @@ def _trim(x):
     idx=np.where(np.abs(x)>0.012)[0]
     if len(idx)==0: return x
     return x[max(0,idx[0]-int(.04*SR)):idx[-1]+int(.12*SR)]
-def tts(text,voice):
+def tts(text,voice,prev=None,nxt=None):
     """ElevenLabs text to speech, cached in voice_cache/ so a line is only ever paid for once."""
     os.makedirs("voice_cache",exist_ok=True)
-    h=hashlib.sha1(f"{voice['id']}|{voice.get('model','eleven_multilingual_v2')}|{voice.get('stability',.4)}|{voice.get('style',.35)}|{voice.get('speed',1.05)}|{text}".encode()).hexdigest()[:16]
+    h=hashlib.sha1(f"{voice['id']}|{voice.get('model','eleven_multilingual_v2')}|{voice.get('stability',.4)}|{voice.get('style',.35)}|{voice.get('speed',1.05)}|{prev}|{nxt}|{text}".encode()).hexdigest()[:16]
     p=f"voice_cache/{h}.mp3"
     if not os.path.exists(p):
         if os.environ.get("FAKE_VOICE"):   # offline test: syllable-like placeholder, no network
@@ -89,7 +89,7 @@ def tts(text,voice):
             return x.astype(np.float32)
         key=os.environ["ELEVENLABS_API_KEY"]
         body=json.dumps({"text":text,"model_id":voice.get("model","eleven_multilingual_v2"),
-            "voice_settings":{"stability":voice.get("stability",.4),"similarity_boost":voice.get("similarity",.75),"style":voice.get("style",.35),"speed":voice.get("speed",1.05),"use_speaker_boost":True}}).encode()
+            "voice_settings":{"stability":voice.get("stability",.4),"similarity_boost":voice.get("similarity",.75),"style":voice.get("style",.35),"speed":voice.get("speed",1.05),"use_speaker_boost":True},**({"previous_text":prev} if prev else {}),**({"next_text":nxt} if nxt else {})}).encode()
         rq=urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice['id']}?output_format=mp3_44100_128",data=body,
             headers={"xi-api-key":key,"Content-Type":"application/json","Accept":"audio/mpeg"})
         try: data=urllib.request.urlopen(rq,timeout=90).read()
@@ -99,10 +99,11 @@ def tts(text,voice):
 def voice_track(scenes,voice):
     """Fills scene durations from the spoken lines. Returns (voice array, total seconds)."""
     t=0.0; parts=[]
-    for sc in scenes:
+    for i,sc in enumerate(scenes):
         clip=None
         if sc.get("say"):
-            clip=tts(sc["say"],voice); clip=clip/(np.sqrt((clip**2).mean())+1e-9)*0.11
+            pv=next((x["say"] for x in reversed(scenes[:i]) if x.get("say")),None); nx=next((x["say"] for x in scenes[i+1:] if x.get("say")),None)
+            clip=tts(sc["say"],voice,pv,nx); clip=clip/(np.sqrt((clip**2).mean())+1e-9)*0.11
             sc["dur"]=max(sc["dur"],.4+len(clip)/SR+(1.4 if sc["kind"]=="end" else .6))
         parts.append((t+.4,clip)); t+=sc["dur"]
     v=np.zeros(int((t+2)*SR),dtype=np.float32)
