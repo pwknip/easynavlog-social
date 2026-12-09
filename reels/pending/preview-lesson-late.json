@@ -1,0 +1,72 @@
+{
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "seed": 22,
+ "scenes": [
+  {
+   "kind": "quiz",
+   "text": "10 NM to the first checkpoint. Planned 6 min. You took 7. What now?",
+   "art": "rows",
+   "a": [
+    [
+     "Leg 1",
+     "10 NM"
+    ],
+    [
+     "Planned / actual",
+     "6 / 7 min"
+    ],
+    [
+     "Remaining",
+     "40 NM"
+    ]
+   ],
+   "dur": 3.5,
+   "say": "[question] The first checkpoint was ten miles out, and you planned six minutes. You hit it at seven. What now?"
+  },
+  {
+   "kind": "fig",
+   "img": "reels/figs/phak-16-26-flightlog.png",
+   "cite": "PHAK, Figure 16-26. Pilot’s planning sheet and visual flight log.",
+   "sub": "Estimated vs actual",
+   "dur": 3.5,
+   "say": "The handbook's flight log has a column for your estimated time and one for your actual time. That's how you catch this early."
+  },
+  {
+   "kind": "faa",
+   "quote": "To find the GS, divide the distance flown by the time required.",
+   "cite": "Pilot’s Handbook of Aeronautical Knowledge, FAA-H-8083-25C (2023), Chapter 16, Basic Calculations",
+   "dur": 3.5,
+   "say": "[pause] Then work out your real groundspeed. The handbook says divide the distance flown by the time required."
+  },
+  {
+   "kind": "text",
+   "text": "10 ÷ 7 × 60 ≈ 86 kt",
+   "sub": "40 NM at 86 kt takes about 28 min, not 24",
+   "dur": 3,
+   "say": "Ten miles in seven minutes is about eighty six knots, not a hundred. So your remaining forty miles takes about twenty eight minutes, not the twenty four you planned."
+  },
+  {
+   "kind": "answer",
+   "text": "Update your ETAs",
+   "sub": "And check your fuel against the new time.",
+   "dur": 3,
+   "say": "Update your ETAs, and check your fuel against the new time."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Study aid only. Train with your CFI. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
+  }
+ ],
+ "out": "previews/lesson-late.mp4"
+}

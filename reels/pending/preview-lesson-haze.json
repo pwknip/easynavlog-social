@@ -1,0 +1,57 @@
+{
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "seed": 35,
+ "scenes": [
+  {
+   "kind": "quiz",
+   "text": "You picked one checkpoint, and it’s lost in haze. Now what?",
+   "dur": 3,
+   "say": "[question] You picked one checkpoint, and it's lost in haze. Now what?"
+  },
+  {
+   "kind": "faa",
+   "quote": "Never place complete reliance on any single checkpoint. Choose ample checkpoints.",
+   "cite": "Pilot’s Handbook of Aeronautical Knowledge, FAA-H-8083-25C (2023), Chapter 16, Pilotage",
+   "dur": 3.5,
+   "say": "[pause] That's why the handbook says never rely on a single checkpoint. Choose plenty."
+  },
+  {
+   "kind": "fig",
+   "img": "reels/figs/phak-16-25-chart.png",
+   "cite": "PHAK, Figure 16-25. Sectional chart excerpt.",
+   "sub": "Several checkpoints along the line",
+   "dur": 3.5,
+   "say": "Here's the handbook's example, with four checkpoints along the route. Pick things that stand out, like a lake, a highway crossing, or a shaded town, not a small circle that might be three houses."
+  },
+  {
+   "kind": "faa",
+   "quote": "If possible, select features that make useful boundaries or brackets on each side of the course, such as highways, rivers, railroads, and mountains.",
+   "cite": "Pilot’s Handbook of Aeronautical Knowledge, FAA-H-8083-25C (2023), Chapter 16, Pilotage",
+   "dur": 4,
+   "say": "And choose features on both sides of your route, so you know when you've drifted."
+  },
+  {
+   "kind": "answer",
+   "text": "If one is missed, look for the next",
+   "sub": "Hold your heading.",
+   "dur": 3.5,
+   "say": "If you miss one, look for the next one, and hold your heading."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Study aid only. Train with your CFI. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
+  }
+ ],
+ "out": "previews/lesson-haze.mp4"
+}

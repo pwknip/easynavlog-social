@@ -1,0 +1,57 @@
+{
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "seed": 1,
+ "scenes": [
+  {
+   "kind": "quiz",
+   "text": "Your magnetic heading is 060°. What do you steer on the compass?",
+   "dur": 3.5,
+   "say": "[question] Your magnetic heading is oh six oh. What heading do you actually steer on the compass?"
+  },
+  {
+   "kind": "faa",
+   "quote": "The deviation is different for each aircraft, and it also may vary for different headings in the same aircraft.",
+   "cite": "Pilot’s Handbook of Aeronautical Knowledge, FAA-H-8083-25C (2023), Chapter 16, Deviation",
+   "dur": 3.5,
+   "say": "The handbook says deviation is different for every airplane, and changes with heading. That's why there's a card."
+  },
+  {
+   "kind": "fig",
+   "img": "reels/figs/phak-16-12-deviation-card.png",
+   "cite": "PHAK, Figure 16-12. Compass deviation card.",
+   "sub": "Find 60 on the top row",
+   "dur": 3.5,
+   "say": "Here's a deviation card. The top row is the magnetic heading you want. The bottom row is what to steer by the compass."
+  },
+  {
+   "kind": "text",
+   "text": "060° → steer 057°",
+   "sub": "Between entries? Interpolate.",
+   "dur": 3,
+   "say": "[pause] On this card, sixty magnetic means steer fifty seven. For headings between the entries, you estimate between them."
+  },
+  {
+   "kind": "answer",
+   "text": "Steer 057°",
+   "sub": "Your airplane's card is different. Use yours.",
+   "dur": 3,
+   "say": "So you steer oh five seven. This card is only an example. Use the one in your airplane."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Study aid only. Train with your CFI. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
+  }
+ ],
+ "out": "previews/lesson-deviation.mp4"
+}

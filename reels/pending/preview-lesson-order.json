@@ -1,0 +1,50 @@
+{
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "seed": 14,
+ "scenes": [
+  {
+   "kind": "quiz",
+   "text": "True course, wind, variation, deviation. What order do you apply them?",
+   "dur": 3.5,
+   "say": "[question] True course, wind, variation, deviation. What order do you apply them in?"
+  },
+  {
+   "kind": "fig",
+   "img": "reels/figs/phak-16-16-corrections.png",
+   "cite": "PHAK, Figure 16-16. Relationship between true, magnetic, and compass headings.",
+   "sub": "TH, then MH, then CH",
+   "dur": 3.5,
+   "say": "[pause] Start with your true course. Correct for wind to get true heading. Then variation gives magnetic heading, and deviation gives compass heading."
+  },
+  {
+   "kind": "faa",
+   "quote": "TC ± WCA = TH ± V = MH ± D = CH",
+   "cite": "Pilot’s Handbook of Aeronautical Knowledge, FAA-H-8083-25C (2023), Chapter 16, flight planning example",
+   "dur": 3.5,
+   "say": "The handbook writes it as one line. True course, plus or minus wind correction, equals true heading. Plus or minus variation, equals magnetic heading. Plus or minus deviation, equals compass heading."
+  },
+  {
+   "kind": "answer",
+   "text": "Wind, variation, deviation",
+   "sub": "TC → TH → MH → CH",
+   "dur": 3,
+   "say": "Wind first, then variation, then deviation. That's the order on every navlog."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Study aid only. Train with your CFI. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
+  }
+ ],
+ "out": "previews/lesson-order.mp4"
+}
