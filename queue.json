@@ -20,7 +20,7 @@
       "2026-12-14-product.jpg"
     ],
     "caption": "Type a route. Get your school's navlog.\n\nEnter a route and your airplane, and EasyNavLog works the wind triangle for every leg and lays it out on a printable navlog. Standard VFR and IFR navlogs are free. School formats are part of Pro, with a 14 day free trial.\n\nTry it at easynavlog.com\n\n#flighttraining #studentpilot #aviationstudent #navlog",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-15-lesson",
@@ -29,7 +29,7 @@
       "2026-12-15-lesson.jpg"
     ],
     "caption": "TVMDC, in order.\n\nTrue course, apply wind correction to get true heading, apply variation to get magnetic heading, apply deviation to get the compass heading you actually fly.\n\nGoing from true toward magnetic: east is least (subtract), west is best (add).\n\nEasyNavLog shows every step for each leg so you can check your own math.\n\n#cfi #studentpilot #groundschool #flighttraining #privatepilot",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-17-product",
@@ -38,7 +38,7 @@
       "2026-12-17-product.jpg"
     ],
     "caption": "Know what you are flying through before you launch.\n\nEasyNavLog shows Class B, C and D, restricted areas and MOAs along your route, with floors and ceilings, and can route around the airspace you choose to avoid.\n\nAlways verify with current charts and your briefing.\n\neasynavlog.com\n\n#flighttraining #studentpilot #crosscountry #aviationstudent #flightplanning",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-18-lesson",
@@ -47,7 +47,7 @@
       "2026-12-18-lesson.jpg"
     ],
     "caption": "VFR fuel reserves under 14 CFR 91.151.\n\nIn an airplane, you need enough fuel to fly to the first point of intended landing, and then at normal cruise for 30 minutes by day or 45 minutes at night.\n\nThat is the minimum. Many schools and good pilots plan well beyond it.\n\n#cfi #studentpilot #groundschool #flighttraining #checkride",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-20-form",
@@ -56,7 +56,7 @@
       "2026-12-20-form.jpg"
     ],
     "caption": "Every program has its own navlog form, and none of them look like what the big apps give you.\n\nLive now in EasyNavLog: Melbourne, Kalamazoo, Farmingdale, Daytona, Lafayette, Dubuque and Grand Forks. Layouts are named by city, with no school names or logos.\n\nDon't see yours? DM us a photo of your blank form and we will build it.\n\nWhere do you fly? Tell us in the comments.\n\n#collegiateaviation #flightschool #studentpilot #aviationstudent #flighttraining",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-21-product",
@@ -65,7 +65,7 @@
       "2026-12-21-product.jpg"
     ],
     "caption": "Weight and balance, plus takeoff and landing distances, worked from your airplane's charts, with a warning when a weight can't apply to the airplane.\n\nStill check against your POH. The tool is there so you spend your evening on judgment, not arithmetic.\n\neasynavlog.com\n\n#flighttraining #studentpilot #weightandbalance #aviationstudent #cfi",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-22-lesson",
@@ -74,7 +74,7 @@
       "2026-12-22-lesson.jpg"
     ],
     "caption": "The 1-2-3 rule for IFR alternates (14 CFR 91.169).\n\n1: look at the forecast from one hour before to one hour after your ETA.\n2: ceiling less than 2,000 feet above the airport elevation.\n3: visibility less than 3 statute miles.\n\nIf either is forecast, you need an alternate.\n\n#cfii #instrumentrating #ifr #groundschool #studentpilot",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-24-product",
@@ -83,7 +83,7 @@
       "2026-12-24-product.jpg"
     ],
     "caption": "METARs, TAFs, SIGMETs, G-AIRMETs, PIREPs and TFRs on the map, matched to your ETAs along the route.\n\nSources: NWS and NOAA, plus the FAA data cycle for airports and charts. Always get an official briefing before flight.\n\neasynavlog.com\n\n#flighttraining #studentpilot #aviationweather #aviationstudent #crosscountry",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-26-lesson",
@@ -92,7 +92,7 @@
       "2026-12-26-lesson.jpg"
     ],
     "caption": "A good VFR checkpoint is easy to see from a distance, hard to confuse with something nearby, and close to your planned course.\n\nTowers, rivers meeting highways, and distinctive airports beat a lone building. Spread them so you are never more than about 10 to 15 minutes from the next one.\n\nEasyNavLog suggests VFR checkpoints along your route. You make the final call.\n\n#cfi #studentpilot #crosscountry #flighttraining #pilotlife",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-27-form",
@@ -101,6 +101,6 @@
       "2026-12-27-form.jpg"
     ],
     "caption": "We add school navlog layouts as students send them in. Melbourne, Kalamazoo, Farmingdale, Daytona, Lafayette, Dubuque and Grand Forks are live today.\n\nSend us a photo of your program's blank navlog and we will build it. Layouts are named by city, with no school names or logos.\n\nWhich program do you fly at? Comment below.\n\n#collegiateaviation #flightschool #aviationstudent #studentpilot #futurepilot",
-    "approved": false
+    "approved": true
   }
 ]
