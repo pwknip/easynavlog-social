@@ -7,7 +7,7 @@
    "text": "Checkpoints you can actually see?",
    "sub": "Not a fix that only exists on a GPS.",
    "dur": 2.8,
-   "say": "Checkpoints you can actually find out the window."
+   "say": "Checkpoints you can actually spot out the window."
   },
   {
    "kind": "shot",
@@ -20,7 +20,7 @@
     1076,
     1290
    ],
-   "say": "Highway crossings, towns, lakes, small airports."
+   "say": "Highway crossings, towns, lakes, and small airports."
   },
   {
    "kind": "shot",
@@ -33,7 +33,7 @@
     1260,
     1620
    ],
-   "say": "Tap suggest, and they land along your course."
+   "say": "Tap Suggest, and they're laid out along your course."
   },
   {
    "kind": "end",
@@ -41,15 +41,17 @@
    "sub": "Free to start",
    "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
    "dur": 3.5,
-   "say": "Plan it. Check it. Fly it. Free to start at easy nav log dot com."
+   "say": "Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
   }
  ],
  "voice": {
-  "id": "cgSgspJ2msm6clMCkdW9",
-  "name": "Jessica",
-  "stability": 0.4,
-  "style": 0.2,
-  "speed": 1.0
+  "id": "XrExE9yKIg1WjnnlVkGX",
+  "name": "Matilda",
+  "model": "eleven_multilingual_v2",
+  "stability": 0.55,
+  "style": 0.0,
+  "speed": 0.98,
+  "similarity": 0.75
  },
  "style": "bright",
  "out": "previews/checkpoints.mp4"
