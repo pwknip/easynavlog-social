@@ -1,0 +1,26 @@
+name: Render voiced reels
+on:
+  push:
+    paths: ["reels/pending/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: render
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q numpy pillow
+      - run: python3 reels/render_pending.py
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      - if: always()
+        run: |
+          git config user.name "renderer"
+          git config user.email "renderer@users.noreply.github.com"
+          git add -A media previews reels voice_cache
+          git commit -m "Render voiced reels" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break || sleep 5; done

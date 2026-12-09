@@ -5,11 +5,12 @@ scenes.json: {"scenes":[{"kind":"text","text":"...","sub":"...","dur":2.5},
                         {"kind":"shot","image":"reel_assets/x.png","caption":"...","dur":5,"crop":[l,t,r,b]},
                         {"kind":"end","text":"...","sub":"...","dur":3.5}], "bpm":92, "seed":1}
 Music is synthesised here, so there is no licence to worry about."""
-import sys, json, wave, subprocess, math
+import sys, json, wave, subprocess, math, os, hashlib, urllib.request, urllib.error
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 W,H,FPS=1080,1920,30
-FD="/usr/share/fonts/opentype/inter/"
+FD=os.path.join(os.path.dirname(os.path.abspath(__file__)),"fonts")+"/"
+if not os.path.exists(FD+"Inter-Bold.otf"): FD="/usr/share/fonts/opentype/inter/"
 SKY=(120,190,255); AMB=(255,196,92); WHITE=(255,255,255); SOFT=(200,212,230)
 def font(n,s): return ImageFont.truetype(FD+n,s)
 def wrap(d,text,f,maxw):
@@ -66,10 +67,74 @@ def music(total,bpm,seed):
     x=x*fade; x=x/np.max(np.abs(x))*0.7
     st=np.stack([x,np.roll(x,40)],axis=1)
     return (st*32767).astype(np.int16)
+
+SR=44100
+def _decode(path):
+    raw=subprocess.run(["ffmpeg","-v","error","-i",path,"-f","f32le","-ac","1","-ar",str(SR),"-"],capture_output=True,check=True).stdout
+    return np.frombuffer(raw,dtype=np.float32).copy()
+def _trim(x):
+    idx=np.where(np.abs(x)>0.012)[0]
+    if len(idx)==0: return x
+    return x[max(0,idx[0]-int(.04*SR)):idx[-1]+int(.12*SR)]
+def tts(text,voice):
+    """ElevenLabs text to speech, cached in voice_cache/ so a line is only ever paid for once."""
+    os.makedirs("voice_cache",exist_ok=True)
+    h=hashlib.sha1(f"{voice['id']}|{voice.get('model','eleven_multilingual_v2')}|{text}".encode()).hexdigest()[:16]
+    p=f"voice_cache/{h}.mp3"
+    if not os.path.exists(p):
+        if os.environ.get("FAKE_VOICE"):   # offline test: syllable-like placeholder, no network
+            n=int(max(.8,len(text.split())*.36)*SR); t=np.arange(n)/SR
+            rng=np.random.default_rng(len(text)); env=np.abs(np.sin(2*np.pi*3.2*t))**.7
+            x=(np.sin(2*np.pi*140*t)+.5*np.sin(2*np.pi*280*t)+.25*np.sin(2*np.pi*560*t))*env*.3
+            return x.astype(np.float32)
+        key=os.environ["ELEVENLABS_API_KEY"]
+        body=json.dumps({"text":text,"model_id":voice.get("model","eleven_multilingual_v2"),
+            "voice_settings":{"stability":voice.get("stability",.5),"similarity_boost":.8,"style":voice.get("style",.25),"use_speaker_boost":True}}).encode()
+        rq=urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice['id']}?output_format=mp3_44100_128",data=body,
+            headers={"xi-api-key":key,"Content-Type":"application/json","Accept":"audio/mpeg"})
+        try: data=urllib.request.urlopen(rq,timeout=90).read()
+        except urllib.error.HTTPError as e: raise SystemExit(f"ElevenLabs {e.code}: {e.read()[:300]!r}")
+        open(p,"wb").write(data)
+    return _trim(_decode(p))
+def voice_track(scenes,voice):
+    """Fills scene durations from the spoken lines. Returns (voice array, total seconds)."""
+    t=0.0; parts=[]
+    for sc in scenes:
+        clip=None
+        if sc.get("say"):
+            clip=tts(sc["say"],voice); clip=clip/(np.sqrt((clip**2).mean())+1e-9)*0.11
+            sc["dur"]=max(sc["dur"],.4+len(clip)/SR+(1.4 if sc["kind"]=="end" else .6))
+        parts.append((t+.4,clip)); t+=sc["dur"]
+    v=np.zeros(int((t+2)*SR),dtype=np.float32)
+    for st,c in parts:
+        if c is not None: v[int(st*SR):int(st*SR)+len(c)]+=c
+    return v,t
+def mix(total,voice_arr,spec):
+    import house2
+    duck=None
+    if voice_arr is not None:
+        env=np.abs(voice_arr)>0.02
+        k=np.ones(int(.25*SR))/int(.25*SR)
+        d=np.convolve(env.astype(np.float32),k,mode="same"); d=np.clip(d*6,0,1)
+        d=np.maximum(d,np.roll(d,int(.12*SR)))   # release tail
+        duck=d
+    m=house2.render(spec.get("style","bright"),spec.get("seed",3),total,duck)[:,0]
+    out=m*.55
+    if voice_arr is not None:
+        n=min(len(out),len(voice_arr)); out[:n]+=voice_arr[:n]*1.0
+    out=np.tanh(out*1.1)*.92
+    st=np.stack([out,out],axis=1)
+    return (st*32767).astype(np.int16)
 def main(spec_path,out):
     spec=json.load(open(spec_path)); scenes=spec["scenes"]
-    total=sum(s["dur"] for s in scenes)
-    pcm=music(total,spec.get("bpm",92),spec.get("seed",1))
+    if spec.get("voice"):
+        va,total=voice_track(scenes,spec["voice"])
+        pcm=mix(total,va,spec)
+    elif spec.get("music")=="house":
+        total=sum(s["dur"] for s in scenes); pcm=mix(total,None,spec)
+    else:
+        total=sum(s["dur"] for s in scenes)
+        pcm=music(total,spec.get("bpm",92),spec.get("seed",1))
     wav=out+".wav"
     with wave.open(wav,"wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(44100); w.writeframes(pcm.tobytes())

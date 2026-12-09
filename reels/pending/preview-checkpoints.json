@@ -1,0 +1,52 @@
+{
+ "bpm": 92,
+ "seed": 3,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Checkpoints you can actually see?",
+   "sub": "Not a fix that only exists on a GPS.",
+   "dur": 2.8,
+   "say": "Checkpoints you can actually find out the window."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/checkpoints.png",
+   "caption": "Highway crossings, towns, lakes, small airports.",
+   "dur": 5.2,
+   "crop": [
+    0,
+    0,
+    1076,
+    1290
+   ],
+   "say": "Highway crossings, towns, lakes, small airports."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/home.png",
+   "caption": "Tap Suggest and they land along your course.",
+   "dur": 4.2,
+   "crop": [
+    60,
+    60,
+    1260,
+    1620
+   ],
+   "say": "Tap suggest, and they land along your course."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "Plan it. Check it. Fly it. Free to start at easy nav log dot com."
+  }
+ ],
+ "voice": {
+  "id": "FGY2WhTYpPnrIDTdsKH5"
+ },
+ "style": "bright",
+ "out": "previews/checkpoints.mp4"
+}
