@@ -193,6 +193,16 @@ def lesson(d,fr,sc,tsec,p):
         ARTS[sc["art"]](d,sc,p) if sc.get("art") else None
         d.rounded_rectangle((120,1560,W-120,1580),10,fill=PANEL)
         d.rounded_rectangle((120,1560,120+int((W-240)*(1-p)),1580),10,fill=AMB)
+    elif k=="fig":
+        from PIL import Image as _I
+        _pill(d,"FROM THE HANDBOOK",300,SKY)
+        im=_I.open(sc["img"]).convert("RGB"); mw=W-140; s=min(mw/im.width,1000/im.height); im=im.resize((int(im.width*s),int(im.height*s)))
+        pw=im.width+40; ph=im.height+40; x0=(W-pw)//2; y0=max(480,(H-ph-300)//2+140)
+        d.rounded_rectangle((x0,y0,x0+pw,y0+ph),28,fill=(246,248,252))
+        fr.paste(im,(x0+20,y0+20))
+        cf=font("Inter-Regular.otf",34); cl=wrap(d,sc["cite"],cf,W-200); yy=y0+ph+36
+        for l in cl: d.text((100,yy),l,font=cf,fill=SOFT); yy+=46
+        if sc.get("sub"): centered(d,wrap(d,sc["sub"],font("Inter-Bold.otf",52),W-160),font("Inter-Bold.otf",52),yy+30,AMB,68)
     elif k=="faa":
         _pill(d,"FAA SAYS",440,SKY)
         top=560; f=font("Inter-Regular.otf",56); q=wrap(d,"\u201c"+sc["quote"]+"\u201d",f,W-260)
@@ -254,7 +264,7 @@ def main(spec_path,out):
                 y=560
                 y=centered(d,wrap(d,sc["text"],big,W-140),big,y,WHITE,110)
                 if sc.get("sub"): centered(d,wrap(d,sc["sub"],mid,W-180),mid,y+40,SOFT,60)
-            elif sc["kind"] in ("quiz","faa","answer"):
+            elif sc["kind"] in ("quiz","faa","answer","fig"):
                 lesson(d,fr,sc,tsec,p)
             else:
                 y=640

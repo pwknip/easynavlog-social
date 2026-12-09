@@ -1,0 +1,58 @@
+{
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "seed": 46,
+ "scenes": [
+  {
+   "kind": "quiz",
+   "text": "Next checkpoint: 27 miles. Groundspeed: 90 knots. When do you cross it?",
+   "art": "timeline",
+   "a": [
+    "Last checkpoint",
+    "1:00",
+    "Next checkpoint",
+    "?",
+    "27 NM at 90 kt",
+    "Distance ÷ groundspeed"
+   ],
+   "dur": 3.5,
+   "say": "[question] Your next checkpoint is 27 miles ahead, and you're doing 90 knots over the ground. When do you cross it?"
+  },
+  {
+   "kind": "faa",
+   "quote": "To find the time (T) in flight, divide the distance (D) by the GS.",
+   "cite": "Pilot’s Handbook of Aeronautical Knowledge, FAA-H-8083-25C (2023), Chapter 16, Basic Calculations",
+   "dur": 3,
+   "say": "The handbook gives you the formula. Time is distance divided by groundspeed."
+  },
+  {
+   "kind": "text",
+   "text": "27 ÷ 90 = 0.3 hour",
+   "sub": "0.3 × 60 = 18 minutes",
+   "dur": 3,
+   "say": "[pause] 27 divided by 90 is point three of an hour. Multiply by 60, and that's 18 minutes."
+  },
+  {
+   "kind": "answer",
+   "text": "18 minutes",
+   "sub": "Passed the last one at 1:00? You cross this one at 1:18.",
+   "dur": 3,
+   "say": "So if you passed the last checkpoint at one o'clock, you cross this one at one eighteen. Write it on your navlog before you go."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Study aid only. Train with your CFI. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
+  }
+ ],
+ "out": "previews/lesson-eta.mp4"
+}
