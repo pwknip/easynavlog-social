@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+  push:
+    paths: ["queue.json", ".github/workflows/post.yml"]
 permissions:
   contents: write
 concurrency: instagram
