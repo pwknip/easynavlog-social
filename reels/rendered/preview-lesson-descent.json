@@ -53,6 +53,28 @@
    "say": "A quick check: three miles per thousand feet gives you twelve. It's a rule of thumb, not an FAA rule, but it tells you your math is close."
   },
   {
+   "kind": "faa",
+   "quote": "For a typical idle power descent, the top of descent (TOD), point A in figure 16-14, is determined by altitude, adjusted for wind.",
+   "cite": "Airplane Flying Handbook, FAA-H-8083-3C (2021), Chapter 16, Descent Planning (jet airplanes)",
+   "dur": 4,
+   "say": "The Airplane Flying Handbook says the top of descent is determined by altitude, adjusted for wind. That passage is about jets, but the planning idea is the same."
+  },
+  {
+   "kind": "fig",
+   "img": "reels/figs/afh-16-14-descent-profile.png",
+   "cite": "AFH, Figure 16-14. Typical descent profile.",
+   "sub": "Plan the top of descent",
+   "dur": 3.5,
+   "say": "Point A is where you start down. Plan it ahead, so you're never chasing the airport."
+  },
+  {
+   "kind": "text",
+   "text": "Check your POH",
+   "sub": "Many POHs list time, distance and fuel for climb and descent. Use yours if it has them.",
+   "dur": 4,
+   "say": "One more thing. Your P O H often has a time, distance, and fuel table for climb and descent. If yours does, use it. Your navlog can account for that, too."
+  },
+  {
    "kind": "answer",
    "text": "About 13 NM out",
    "sub": "Write the top of descent on your navlog.",

@@ -7,7 +7,7 @@
   "similarity": 0.74
  },
  "style": "bright",
- "seed": 46,
+ "seed": 4,
  "scenes": [
   {
    "kind": "quiz",
@@ -37,6 +37,13 @@
    "sub": "0.3 × 60 = 18 minutes",
    "dur": 3,
    "say": "[pause] 27 divided by 90 is point three of an hour. Multiply by 60, and that's 18 minutes."
+  },
+  {
+   "kind": "text",
+   "text": "Climbing first?",
+   "sub": "Take climb time and distance from your POH, then use cruise math.",
+   "dur": 3.5,
+   "say": "If you're climbing first, take the climb time and distance from your P O H, then use this math for the cruise."
   },
   {
    "kind": "answer",

@@ -7,7 +7,7 @@
   "similarity": 0.74
  },
  "style": "bright",
- "seed": 12,
+ "seed": 18,
  "scenes": [
   {
    "kind": "quiz",
@@ -50,6 +50,14 @@
    "cite": "Pilot’s Handbook of Aeronautical Knowledge, FAA-H-8083-25C (2023), Chapter 16, Fuel Consumption",
    "dur": 3.5,
    "say": "And the handbook reminds you to plan for startup, taxi, and the higher burn in the climb."
+  },
+  {
+   "kind": "fig",
+   "img": "reels/figs/phak-11-25-climb-chart.png",
+   "cite": "PHAK, Figure 11-25. Fuel, time, and distance climb chart.",
+   "sub": "Your POH has a chart like this",
+   "dur": 4,
+   "say": "Your P O H has a climb chart like this one, with fuel, time, and distance to your cruise altitude. Add that climb fuel to your plan."
   },
   {
    "kind": "answer",
