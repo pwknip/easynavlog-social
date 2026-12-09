@@ -4,7 +4,7 @@ on:
     - cron: "17 * * * *"
   workflow_dispatch:
   push:
-    paths: ["queue.json", ".github/workflows/post.yml"]
+    paths: ["queue.json", ".github/workflows/post.yml", "heartbeat.txt"]
 permissions:
   contents: write
 concurrency: instagram
