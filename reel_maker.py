@@ -195,7 +195,7 @@ def lesson(d,fr,sc,tsec,p):
         d.rounded_rectangle((120,1560,120+int((W-240)*(1-p)),1580),10,fill=AMB)
     elif k=="fig":
         from PIL import Image as _I
-        _pill(d,"FROM THE HANDBOOK",300,SKY)
+        _pill(d,sc.get("pill","FROM THE HANDBOOK"),300,SKY)
         im=_I.open(sc["img"]).convert("RGB"); mw=W-140; s=min(mw/im.width,1000/im.height); im=im.resize((int(im.width*s),int(im.height*s)))
         pw=im.width+40; ph=im.height+40; x0=(W-pw)//2; y0=max(480,(H-ph-300)//2+140)
         d.rounded_rectangle((x0,y0,x0+pw,y0+ph),28,fill=(246,248,252))

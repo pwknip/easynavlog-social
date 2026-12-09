@@ -83,8 +83,12 @@ LESSONS.update({
 AFH="Airplane Flying Handbook, FAA-H-8083-3C (2021)"
 # descent: handbook imagery plus POH note
 D=LESSONS["descent"]
-D[3:4]=[D[3],
- F("phak-16-26b-climb-table.png","PHAK, Figure 11-26. Fuel time distance climb.","Check your POH","One more thing. Your P O H often has a time, distance, and fuel table for climb and descent, like this climb table from the handbook. If yours does, use it. Your navlog can account for that, too.",4.5)]
+D[1:4]=[
+ {"kind":"text","text":"4,000 ÷ 500 = 8 min","sub":"8 min × 1.7 NM/min ≈ 13 NM","dur":3.5,"say":"Four thousand feet to lose, at five hundred a minute, takes eight minutes. [pause] A hundred knots is about one point seven miles a minute, so eight minutes is about thirteen miles."},
+ {"kind":"text","text":"Check: 3 NM per 1,000 ft","sub":"4 × 3 = 12 NM. Rule of thumb, not an FAA rule.","dur":3.5,"say":"A quick check: three miles per thousand feet gives you twelve. It's a rule of thumb, not an FAA rule, but it tells you your math is close."}]
+D[3:3]=[
+ dict(pill="FROM A REAL POH",**F("poh-archer-5-25-descent.png","Piper PA-28-181 Archer II POH, Figure 5-25. Time, distance and fuel to descend.","Your POH has a chart like this","Your P O H often has a time, distance, and fuel chart for descent, like this one from the Archer. It gives you numbers for your own airplane, so use it if you have one.",4.5)),
+ {"kind":"text","text":"Read it twice, subtract","sub":"POH example: 17 − 10.5 = 6.5 min, 40.5 − 25.5 = 15 mi, 1.7 − 1.0 = 0.7 gal","dur":4.5,"say":"You read it once at cruise altitude and once at the airport elevation, then subtract. In the Archer's own example, that works out to six and a half minutes, fifteen miles, and seven tenths of a gallon."}]
 E=LESSONS["fuel"]
 E[3:4]=[E[3],
  F("phak-11-25-climb-chart.png","PHAK, Figure 11-25. Fuel, time, and distance climb chart.","Your POH has a chart like this","Your P O H has a climb chart like this one, with fuel, time, and distance to your cruise altitude. Add that climb fuel to your plan.",4)]
