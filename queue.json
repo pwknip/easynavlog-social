@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "2026-12-08-hello",
+    "publish_at": "2026-12-08T23:23:28-05:00",
+    "files": [
+      "2026-12-08-hello.jpg"
+    ],
+    "caption": "Your route. Your aircraft. Your school's navlog.\n\nEasyNavLog turns a route and your aircraft's performance into a navlog laid out the way your school wants it. Try it at easynavlog.com\n\n#flighttraining #studentpilot #cfi #aviation #navlog",
+    "approved": true
+  }
+]
