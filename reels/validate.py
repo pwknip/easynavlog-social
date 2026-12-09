@@ -12,7 +12,9 @@ for p in q:
     if len(cap)>2200: bad.append(f"{i}: caption too long")
     for f in p.get("files",[]):
         path="media/"+f
-        if not os.path.exists(path): bad.append(f"{i}: missing {path}"); continue
+        if not os.path.exists(path):
+            if f.endswith(".mp4") and os.path.exists(f"reels/pending/{i}.json"): continue   # waiting for the render workflow
+            bad.append(f"{i}: missing {path}"); continue
         if f.lower().endswith(".mp4"):
             out=subprocess.run(["ffprobe","-v","error","-show_entries","stream=codec_type,codec_name,width,height:format=duration","-of","json",path],capture_output=True,text=True).stdout
             j=json.loads(out); st={s["codec_type"]:s for s in j["streams"]}; dur=float(j["format"]["duration"])

@@ -24,5 +24,14 @@ and that are already in this repo's posts. When unsure, leave it out.
 
 ## Every reel
 - Ends with the end card (it carries the disclaimer: sample flight, a planning aid, verify with POH, charts and an official briefing).
-- 9:16, 5 to 25 seconds, uses only images in reel_assets/. Different hook and caption from reels already in the queue.
+- 9:16, about 15 to 40 seconds (the voice sets the length), uses only images in reel_assets/. Different hook and caption from reels already in the queue.
 - Run `python3 reels/validate.py` before pushing. If it fails, fix it or do not push.
+
+## Voiceover (every reel is voiced and has house music)
+- Every scene in extra.json needs a `say` line. Spoken lines obey every rule above (same claims, no dashes, no school names, no prices).
+- Write the way a friendly person talks: contractions, short sentences, no "okay so", no slang. Spell the brand "easy nav log" and the site "easy nav log dot com".
+- Tags are allowed and expected, kept light: the hook line starts with [thoughtful] (or [question] for a question), the third line may start with [pause], the last line starts with [warm, helpful]. No other tags (no [excited], [laughs], [whispers], [shouting]).
+- The last line is the sign-off, e.g. "Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
+- Do not run reel_maker or topup in a way that renders locally; topup only writes reels/pending/<id>.json and the queue entry. The render workflow (needs the ELEVENLABS_API_KEY secret) makes the mp4 a few minutes after the push.
+- validate.py accepts a queued mp4 that does not exist yet only when its pending spec exists. After pushing, wait about 10 minutes, `git pull`, and check reels/render.log for OK (a FAIL line means fix and re-push).
+- Voice settings live in reels/voice.json (Lyan, eleven_v4, stability 0.5, similarity 0.74). Do not change them.
