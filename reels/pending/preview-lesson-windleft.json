@@ -1,0 +1,72 @@
+{
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "seed": 45,
+ "scenes": [
+  {
+   "kind": "quiz",
+   "text": "The wind is from your left. Do you point left or right of your course?",
+   "art": "rows",
+   "a": [
+    [
+     "Course",
+     "North"
+    ],
+    [
+     "Wind",
+     "From the west, 25 kt"
+    ],
+    [
+     "Airspeed",
+     "100 kt"
+    ]
+   ],
+   "dur": 3.5,
+   "say": "[question] The wind is coming from your left. Do you point left or right of your course?"
+  },
+  {
+   "kind": "fig",
+   "img": "reels/figs/phak-16-15-drift.png",
+   "cite": "PHAK, Figure 16-15. Effects of wind drift on maintaining desired course.",
+   "sub": "Heading is not track",
+   "dur": 3.5,
+   "say": "Here's what the wind does. The nose points one way, but the airplane tracks another. Heading is where the nose points. Track is where you actually go."
+  },
+  {
+   "kind": "faa",
+   "quote": "This is the wind correction angle (WCA) and is expressed in terms of degrees right or left of the TC.",
+   "cite": "Pilot’s Handbook of Aeronautical Knowledge, FAA-H-8083-25C (2023), Chapter 16, Effect of Wind",
+   "dur": 3.5,
+   "say": "The handbook calls the correction the wind correction angle. You point the nose into the wind, so you hold it left."
+  },
+  {
+   "kind": "text",
+   "text": "About 15° left",
+   "sub": "Groundspeed drops to about 97 kt",
+   "dur": 3,
+   "say": "[pause] With a hundred knots of airspeed and twenty five knots of wind, that's about fifteen degrees left. Your groundspeed drops to about ninety seven knots."
+  },
+  {
+   "kind": "answer",
+   "text": "Left, into the wind",
+   "sub": "Your navlog works it out for every leg.",
+   "dur": 3,
+   "say": "So you point left, into the wind. Your navlog works this out for every leg, so you're not doing it by hand in the cockpit."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Study aid only. Train with your CFI. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
+  }
+ ],
+ "out": "previews/lesson-windleft.mp4"
+}
