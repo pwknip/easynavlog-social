@@ -129,6 +129,87 @@ def mix(total,voice_arr,spec):
     out=np.tanh(out*1.1)*.92
     st=np.stack([out,out],axis=1)
     return (st*32767).astype(np.int16)
+
+# ---------- lesson scenes (quiz / faa / answer) ----------
+DARK=(11,37,69); INK=(18,28,44); GREY=(96,110,130); PANEL=(24,44,78)
+def _pill(d,text,y,fill=AMB):
+    f=font("Inter-Bold.otf",34); w=int(d.textlength(text,font=f))+60
+    d.rounded_rectangle((W//2-w//2,y,W//2+w//2,y+64),32,fill=fill)
+    d.text((W//2,y+14),text,font=f,fill=DARK,anchor="ma")
+def _arrow(d,x,y,col,size=26):
+    d.polygon([(x+size,y),(x-size*0.7,y-size*0.7),(x-size*0.3,y),(x-size*0.7,y+size*0.7)],fill=col)
+def art_timeline(d,sc,p):
+    a=sc["a"]; L,R,y=230,850,1240
+    d.line([(L,y),(R,y)],fill=SOFT,width=8)
+    for x,lab,sub in ((L,a[0],a[1]),(R,a[2],a[3])):
+        d.ellipse((x-22,y-22,x+22,y+22),fill=AMB)
+        d.text((x,y+50),lab,font=font("Inter-Bold.otf",40),fill=WHITE,anchor="ma")
+        d.text((x,y+100),sub,font=font("Inter-Regular.otf",34),fill=SOFT,anchor="ma")
+    d.text((W//2,y-250),a[4],font=font("Inter-Bold.otf",64),fill=SKY,anchor="ma")
+    d.text((W//2,y-330),a[5],font=font("Inter-Regular.otf",44),fill=WHITE,anchor="ma")
+    px=L+(R-L)*ease(p); _arrow(d,int(px),y-70,WHITE,34)
+def art_compass(d,sc,p):
+    import math
+    cx,cy,r=540,1170,260
+    d.ellipse((cx-r,cy-r,cx+r,cy+r),outline=SOFT,width=6)
+    f=font("Inter-Bold.otf",44)
+    for ang,lab in ((0,"N"),(90,"E"),(180,"S"),(270,"W")):
+        x=cx+(r+50)*math.sin(math.radians(ang)); y=cy-(r+50)*math.cos(math.radians(ang))
+        d.text((x,y),lab,font=f,fill=SOFT,anchor="mm")
+    for ang in range(0,360,30):
+        x1=cx+(r-30)*math.sin(math.radians(ang)); y1=cy-(r-30)*math.cos(math.radians(ang))
+        x2=cx+r*math.sin(math.radians(ang)); y2=cy-r*math.cos(math.radians(ang)); d.line([(x1,y1),(x2,y2)],fill=SOFT,width=4)
+    # true north line
+    d.line([(cx,cy),(cx,cy-r+10)],fill=WHITE,width=8); d.text((cx+20,cy-r-30),"TRUE N",font=font("Inter-Bold.otf",32),fill=WHITE,anchor="la")
+    # magnetic north rotated by variation (west = left)
+    v=sc["a"][0]; ang=-v*ease(p*1.6)
+    x=cx+(r-10)*math.sin(math.radians(ang)); y=cy-(r-10)*math.cos(math.radians(ang))
+    d.line([(cx,cy),(x,y)],fill=AMB,width=8); d.text((x-30,y-50),"MAG N",font=font("Inter-Bold.otf",32),fill=AMB,anchor="ra")
+    # course arrow to the right
+    d.line([(cx,cy),(cx+r-20,cy)],fill=SKY,width=10); _arrow(d,cx+r-10,cy,SKY,34)
+    d.text((cx+40,cy+30),sc["a"][1],font=font("Inter-Bold.otf",40),fill=SKY,anchor="la")
+def art_code(d,sc,p):
+    a=sc["a"]  # [alt, dir, spd, temp, label]
+    d.text((W//2,1000),a[0],font=font("Inter-Bold.otf",56),fill=SOFT,anchor="ma")
+    f=font("Inter-Bold.otf",170); parts=[(a[1],SKY),(a[2],AMB),(a[3],WHITE)]
+    tot=sum(d.textlength(t,font=f) for t,_ in parts)+2*30; x=W//2-tot/2
+    for t,c in parts:
+        d.text((x,1030),t,font=f,fill=c,anchor="la"); x+=d.textlength(t,font=f)+30
+    if sc.get("reveal"):
+        x=W//2-tot/2; fl=font("Inter-Regular.otf",40)
+        for (t,c),lab in zip(parts,sc["reveal"]):
+            w=d.textlength(t,font=f); d.text((x+w/2,1250),lab,font=fl,fill=c,anchor="ma"); x+=w+30
+def art_rows(d,sc,p):
+    y=1000; f=font("Inter-Bold.otf",54); g=font("Inter-Regular.otf",46)
+    for lab,val in sc["a"]:
+        d.rounded_rectangle((120,y,W-120,y+110),26,fill=PANEL)
+        d.text((170,y+28),lab,font=g,fill=SOFT); d.text((W-170,y+22),val,font=f,fill=WHITE,anchor="ra"); y+=140
+ARTS={"timeline":art_timeline,"compass":art_compass,"code":art_code,"rows":art_rows}
+def lesson(d,fr,sc,tsec,p):
+    k=sc["kind"]
+    if k=="quiz":
+        _pill(d,sc.get("tag","PLAN IT  QUICK CHECK"),280)
+        y=centered(d,wrap(d,sc["text"],font("Inter-Bold.otf",74),W-140),font("Inter-Bold.otf",74),400,WHITE,92)
+        ARTS[sc["art"]](d,sc,p) if sc.get("art") else None
+        d.rounded_rectangle((120,1560,W-120,1580),10,fill=PANEL)
+        d.rounded_rectangle((120,1560,120+int((W-240)*(1-p)),1580),10,fill=AMB)
+    elif k=="faa":
+        _pill(d,"FAA SAYS",440,SKY)
+        top=560; f=font("Inter-Regular.otf",56); q=wrap(d,"\u201c"+sc["quote"]+"\u201d",f,W-260)
+        cf=font("Inter-Regular.otf",32); cl=wrap(d,sc["cite"],cf,W-260)
+        h=len(q)*76+len(cl)*42+150
+        d.rounded_rectangle((70,top,W-70,top+h),36,fill=(246,248,252))
+        d.rectangle((70,top+36,90,top+h-36),fill=AMB)
+        yy=top+60
+        for l in q: d.text((130,yy),l,font=f,fill=INK); yy+=76
+        yy+=30; d.line([(130,yy),(W-130,yy)],fill=(200,208,220),width=3); yy+=26
+        for l in cl: d.text((130,yy),l,font=cf,fill=GREY); yy+=42
+        if sc.get("sub"): centered(d,wrap(d,sc["sub"],font("Inter-Regular.otf",44),W-180),font("Inter-Regular.otf",44),top+h+50,SOFT,58)
+    else:  # answer
+        _pill(d,"ANSWER",560)
+        y=centered(d,wrap(d,sc["text"],font("Inter-Bold.otf",150),W-120),font("Inter-Bold.otf",150),700,WHITE,170)
+        if sc.get("sub"): y=centered(d,wrap(d,sc["sub"],font("Inter-Regular.otf",50),W-180),font("Inter-Regular.otf",50),y+40,AMB,66)
+        if sc.get("art"): ARTS[sc["art"]](d,sc,1.0)
 def main(spec_path,out):
     spec=json.load(open(spec_path)); scenes=spec["scenes"]
     if spec.get("voice"):
@@ -173,6 +254,8 @@ def main(spec_path,out):
                 y=560
                 y=centered(d,wrap(d,sc["text"],big,W-140),big,y,WHITE,110)
                 if sc.get("sub"): centered(d,wrap(d,sc["sub"],mid,W-180),mid,y+40,SOFT,60)
+            elif sc["kind"] in ("quiz","faa","answer"):
+                lesson(d,fr,sc,tsec,p)
             else:
                 y=640
                 y=centered(d,wrap(d,sc["text"],big,W-140),big,y,WHITE,110)
