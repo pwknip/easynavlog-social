@@ -200,7 +200,7 @@
       "2026-12-09-demo.jpg"
     ],
     "caption": "Try it right now, no account needed.\n\nPick two airports and your airplane, and EasyNavLog works the wind triangle for every leg and shows the navlog. This is the try-it box on the homepage: Melbourne to Ocala in a Piper Archer, with a sample wind you can move.\n\nWinds on the homepage are placeholders. The app loads live data for your route and time. Not for flight.\n\neasynavlog.com\n\n#flighttraining #studentpilot #aviationstudent #navlog #privatepilot",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-10-sheets",
@@ -209,7 +209,7 @@
       "2026-12-10-sheets.jpg"
     ],
     "caption": "One flight, four different navlogs.\n\nThis is the same sample flight on the Standard, Kalamazoo, Melbourne and Farmingdale layouts. Same numbers, in the columns and order your program hands out.\n\nStandard is free. School layouts are part of Pro, with a 14 day free trial.\n\neasynavlog.com\n\n#flightschool #collegiateaviation #studentpilot #aviationstudent #flighttraining",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-11-checkpoints",
@@ -218,7 +218,7 @@
       "2026-12-11-checkpoints.jpg"
     ],
     "caption": "Checkpoints you can find out the window.\n\nTap Suggest and EasyNavLog lays highway crossings, towns, lakes and small airports along your course, named like a real navlog. Drag any of them, star the ones you use every week.\n\nTick the Orlando Bravo in Airspace to avoid and it routes around it and puts the new legs straight into your list.\n\nYou make the final call on every checkpoint.\n\neasynavlog.com\n\n#vfr #crosscountry #studentpilot #flighttraining #pilotlife",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-12-airspace",
@@ -227,7 +227,7 @@
       "2026-12-12-airspace.jpg"
     ],
     "caption": "Your flight from the side, against the shelves.\n\nEasyNavLog shows Class B, C and D, restricted areas and MOAs along your route at your altitude, with the floors and ceilings you cross. If you would rather stay under a shelf, it finds the altitude. If you would rather stay out of it, it finds the route.\n\nAdvisory only. You are still the pilot in command, and the chart and ATC win.\n\neasynavlog.com\n\n#airspace #vfr #studentpilot #flighttraining #checkride",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2026-12-13-weather",
@@ -236,7 +236,7 @@
       "2026-12-13-weather.jpg"
     ],
     "caption": "The forecast for when you are going, not for right now.\n\nMETARs and TAFs for the departure, the destination and the towered fields near your line, each matched to your ETA over that field. Convective SIGMETs, G-AIRMETs, PIREPs and TFRs are drawn on the map.\n\nThis is a sample weather page. Always get an official briefing before flight.\n\neasynavlog.com\n\n#aviationweather #studentpilot #flighttraining #crosscountry #aviationstudent",
-    "approved": false
+    "approved": true
   },
   {
     "id": "2027-01-13-wind",
@@ -245,6 +245,6 @@
       "2027-01-13-wind.jpg"
     ],
     "caption": "The wind triangle, worked for every leg.\n\nTrue course, wind aloft, wind correction, true heading, variation, magnetic heading, ground speed, time and fuel, in the same order you would work it on an E6B, so you can check it against your own math.\n\nThis is one sample leg from the how-it-works walkthrough.\n\neasynavlog.com\n\n#groundschool #studentpilot #flighttraining #privatepilot #cfi",
-    "approved": false
+    "approved": true
   }
 ]
