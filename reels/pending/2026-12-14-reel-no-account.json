@@ -1,0 +1,70 @@
+{
+ "bpm": 92,
+ "seed": 13,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Still filling out your navlog by hand?",
+   "sub": "Here is a faster way.",
+   "dur": 2.8,
+   "say": "[question] Still filling out your navlog by hand? Here is a faster way."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/home.png",
+   "caption": "Type a route. Pick your airplane.",
+   "dur": 4.5,
+   "crop": [
+    60,
+    60,
+    1260,
+    1620
+   ],
+   "say": "Type a route. Pick your airplane."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/checkpoints.png",
+   "caption": "Tap Suggest. Checkpoints you can see.",
+   "dur": 5,
+   "crop": [
+    0,
+    0,
+    1076,
+    1290
+   ],
+   "say": "[pause] Tap Suggest. Checkpoints you can see."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/airspace.png",
+   "caption": "See your flight against the airspace.",
+   "dur": 4.5,
+   "say": "See your flight against the airspace."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/windtriangle.png",
+   "caption": "Every leg worked like an E6B.",
+   "dur": 4.5,
+   "say": "Every leg worked like an E six B."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
+  }
+ ],
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "out": "media/2026-12-14-reel-no-account.mp4"
+}

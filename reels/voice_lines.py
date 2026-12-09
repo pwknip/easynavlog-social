@@ -25,7 +25,7 @@ def _tag():
         for i,l in enumerate(lines):
             if l.startswith("["): continue
             last=i==len(lines)-1
-            if last: lines[i]="[happy, helpful] "+l
+            if last: lines[i]="[warm, helpful] "+l
             elif i==0: lines[i]=("[question] " if "?" in l.split(".")[0] else "[thoughtful] ")+l
             elif i==2: lines[i]="[pause] "+l
 _tag()

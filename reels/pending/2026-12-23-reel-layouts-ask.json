@@ -1,0 +1,37 @@
+{
+ "bpm": 90,
+ "seed": 40,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Which navlog does your program use?",
+   "sub": "Tell us in the comments.",
+   "dur": 2.8,
+   "say": "[question] Which navlog does your program use? Tell us in the comments."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/four-forms.png",
+   "caption": "We add layouts as students send them in.",
+   "dur": 5.4,
+   "say": "We add layouts as students send them in."
+  },
+  {
+   "kind": "end",
+   "text": "Send us\nyour form.",
+   "sub": "DM a photo of the blank sheet",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Send us your form. Direct message a photo of the blank sheet."
+  }
+ ],
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "out": "media/2026-12-23-reel-layouts-ask.mp4"
+}

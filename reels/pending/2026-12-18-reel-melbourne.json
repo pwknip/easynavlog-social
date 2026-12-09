@@ -1,0 +1,43 @@
+{
+ "bpm": 94,
+ "seed": 39,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Is this your school's navlog?",
+   "sub": "The Melbourne layout.",
+   "dur": 2.8,
+   "say": "[question] Is this your school's navlog? The Melbourne layout."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/sheet-melbourne.webp",
+   "crop": [
+    0,
+    0,
+    2112,
+    1150
+   ],
+   "caption": "Same flight, different columns.",
+   "dur": 6,
+   "say": "Same flight, different columns."
+  },
+  {
+   "kind": "end",
+   "text": "Not yours?\nSend it.",
+   "sub": "We build layouts for classes that ask",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Not yours? Send it, and we build layouts for classes that ask."
+  }
+ ],
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "out": "media/2026-12-18-reel-melbourne.mp4"
+}

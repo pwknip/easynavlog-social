@@ -1,0 +1,56 @@
+{
+ "bpm": 84,
+ "seed": 18,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Worked on your airplane's own charts.",
+   "sub": "Not a template with blanks.",
+   "dur": 2.8,
+   "say": "[thoughtful] Worked on your airplane's own charts, not a template with blanks."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/told-tiles.png",
+   "caption": "Takeoff and landing distances.",
+   "dur": 5.4,
+   "crop": [
+    0,
+    0,
+    702,
+    445
+   ],
+   "say": "Takeoff and landing distances."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/home.png",
+   "caption": "Weight and balance, with a warning.",
+   "dur": 4.2,
+   "crop": [
+    60,
+    60,
+    1260,
+    1620
+   ],
+   "say": "[pause] Weight and balance, with a warning."
+  },
+  {
+   "kind": "end",
+   "text": "Do the math.\nCheck the math.",
+   "sub": "It warns when a weight cannot apply",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Do the math. Check the math. It warns when a weight cannot apply."
+  }
+ ],
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "out": "media/2026-12-15-reel-told.mp4"
+}

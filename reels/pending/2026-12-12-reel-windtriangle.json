@@ -1,0 +1,50 @@
+{
+ "bpm": 88,
+ "seed": 21,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Show your work.",
+   "sub": "Every leg, in E6B order.",
+   "dur": 2.8,
+   "say": "[thoughtful] Show your work. Every leg, in E six B order."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/windtriangle.png",
+   "caption": "True course, wind, correction, headings.",
+   "dur": 5.6,
+   "say": "True course, wind, correction, headings."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/home.png",
+   "caption": "Then print it on your form.",
+   "dur": 4.2,
+   "crop": [
+    60,
+    60,
+    1260,
+    1620
+   ],
+   "say": "[pause] Then print it on your form."
+  },
+  {
+   "kind": "end",
+   "text": "Check it\nby hand.",
+   "sub": "Then stop copying it by hand",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Check it by hand. Then stop copying it by hand. Easy nav log dot com."
+  }
+ ],
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "out": "media/2026-12-12-reel-windtriangle.mp4"
+}

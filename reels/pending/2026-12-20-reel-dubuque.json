@@ -1,0 +1,43 @@
+{
+ "bpm": 98,
+ "seed": 31,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Is this your school's navlog?",
+   "sub": "The Dubuque layout.",
+   "dur": 2.8,
+   "say": "[question] Is this your school's navlog? The Dubuque layout."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/sheet-dubuque.webp",
+   "crop": [
+    0,
+    0,
+    2112,
+    1150
+   ],
+   "caption": "Risk assessment, fuel and W&B blocks included.",
+   "dur": 6,
+   "say": "Risk assessment, fuel and weight and balance blocks included."
+  },
+  {
+   "kind": "end",
+   "text": "Not yours?\nSend it.",
+   "sub": "We build layouts for classes that ask",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Not yours? Send it, and we build layouts for classes that ask."
+  }
+ ],
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "out": "media/2026-12-20-reel-dubuque.mp4"
+}

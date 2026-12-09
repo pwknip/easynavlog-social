@@ -1,0 +1,50 @@
+{
+ "bpm": 96,
+ "seed": 50,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "What are you flying through?",
+   "sub": "Look at it before you fly it.",
+   "dur": 2.8,
+   "say": "[question] What are you flying through? Look at it before you fly it."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/airspace.png",
+   "caption": "Class B, C and D, restricted areas and MOAs.",
+   "dur": 5.2,
+   "say": "Class B, C and D, restricted areas and MOAs, along your route."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/checkpoints.png",
+   "caption": "Stay under a shelf, or route around it.",
+   "dur": 4.4,
+   "crop": [
+    0,
+    0,
+    1076,
+    1290
+   ],
+   "say": "[pause] Stay under a shelf, or route around it. Advisory only. You are the pilot in command."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Advisory only. You are the PIC.",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. Easy nav log dot com."
+  }
+ ],
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "out": "media/2026-12-11-reel-airspace.mp4"
+}

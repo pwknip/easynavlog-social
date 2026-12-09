@@ -1,0 +1,50 @@
+{
+ "bpm": 102,
+ "seed": 38,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Pilotage, made easier.",
+   "sub": "Pick checkpoints you can see.",
+   "dur": 2.8,
+   "say": "[thoughtful] Pilotage, made easier. Pick checkpoints you can see."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/checkpoints.png",
+   "caption": "Drag them. Star the ones you use.",
+   "dur": 5.4,
+   "crop": [
+    0,
+    0,
+    1076,
+    1290
+   ],
+   "say": "Drag them. Star the ones you use."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/windtriangle.png",
+   "caption": "Then work every leg.",
+   "dur": 4.4,
+   "say": "[pause] Then work every leg."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
+  }
+ ],
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "out": "media/2026-12-22-reel-checkpoints-2.mp4"
+}

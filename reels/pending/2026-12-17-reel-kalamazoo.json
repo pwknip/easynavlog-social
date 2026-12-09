@@ -1,0 +1,43 @@
+{
+ "bpm": 90,
+ "seed": 48,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Is this your school's navlog?",
+   "sub": "The Kalamazoo layout.",
+   "dur": 2.8,
+   "say": "[question] Is this your school's navlog? The Kalamazoo layout."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/sheet-kalamazoo.webp",
+   "crop": [
+    0,
+    0,
+    1632,
+    1150
+   ],
+   "caption": "Filled in, in the form's own order.",
+   "dur": 6,
+   "say": "Filled in, in the form's own order."
+  },
+  {
+   "kind": "end",
+   "text": "Not yours?\nSend it.",
+   "sub": "We build layouts for classes that ask",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.5,
+   "say": "[warm, helpful] Not yours? Send it, and we build layouts for classes that ask."
+  }
+ ],
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "out": "media/2026-12-17-reel-kalamazoo.mp4"
+}
