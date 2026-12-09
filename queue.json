@@ -14,6 +14,15 @@
     "status": "posted"
   },
   {
+    "id": "2026-12-10-reel-checkpoints",
+    "publish_at": "2026-12-09T01:25:00-05:00",
+    "files": [
+      "2026-12-10-reel-checkpoints.mp4"
+    ],
+    "caption": "Checkpoints you can find out the window.\n\nTap Suggest and EasyNavLog lays highway crossings, towns, lakes and small airports along your course, named like a real navlog. Drag any of them, star the ones you use every week. You make the final call on every checkpoint.\n\neasynavlog.com\n\n#vfr #crosscountry #studentpilot #flighttraining #pilotlife",
+    "approved": true
+  },
+  {
     "id": "2026-12-09-demo",
     "publish_at": "2026-12-09T19:30:00-05:00",
     "files": [
@@ -23,12 +32,12 @@
     "approved": true
   },
   {
-    "id": "2026-12-10-reel-checkpoints",
+    "id": "2026-12-23-reel-layouts-ask",
     "publish_at": "2026-12-10T12:30:00-05:00",
     "files": [
-      "2026-12-10-reel-checkpoints.mp4"
+      "2026-12-23-reel-layouts-ask.mp4"
     ],
-    "caption": "Checkpoints you can find out the window.\n\nTap Suggest and EasyNavLog lays highway crossings, towns, lakes and small airports along your course, named like a real navlog. Drag any of them, star the ones you use every week. You make the final call on every checkpoint.\n\neasynavlog.com\n\n#vfr #crosscountry #studentpilot #flighttraining #pilotlife",
+    "caption": "Which navlog does your program hand you?\n\nWe are adding school layouts as students send them in. Live now: Melbourne, Kalamazoo, Farmingdale, Daytona, Lafayette, Dubuque and Grand Forks. Layouts are named by city, with no school names or logos.\n\nDM us a photo of your blank form and we will build it. Tell us where you fly in the comments.\n\neasynavlog.com\n\n#collegiateaviation #flightschool #aviationstudent #studentpilot #futurepilot",
     "approved": true
   },
   {
@@ -236,15 +245,6 @@
       "2026-12-22-lesson.jpg"
     ],
     "caption": "The 1-2-3 rule for IFR alternates (14 CFR 91.169).\n\n1: look at the forecast from one hour before to one hour after your ETA.\n2: ceiling less than 2,000 feet above the airport elevation.\n3: visibility less than 3 statute miles.\n\nIf either is forecast, you need an alternate.\n\n#cfii #instrumentrating #ifr #groundschool #studentpilot",
-    "approved": true
-  },
-  {
-    "id": "2026-12-23-reel-layouts-ask",
-    "publish_at": "2026-12-23T12:30:00-05:00",
-    "files": [
-      "2026-12-23-reel-layouts-ask.mp4"
-    ],
-    "caption": "Which navlog does your program hand you?\n\nWe are adding school layouts as students send them in. Live now: Melbourne, Kalamazoo, Farmingdale, Daytona, Lafayette, Dubuque and Grand Forks. Layouts are named by city, with no school names or logos.\n\nDM us a photo of your blank form and we will build it. Tell us where you fly in the comments.\n\neasynavlog.com\n\n#collegiateaviation #flightschool #aviationstudent #studentpilot #futurepilot",
     "approved": true
   },
   {
