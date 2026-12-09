@@ -84,8 +84,6 @@ AFH="Airplane Flying Handbook, FAA-H-8083-3C (2021)"
 # descent: handbook imagery plus POH note
 D=LESSONS["descent"]
 D[3:4]=[D[3],
- {"kind":"faa","quote":"For a typical idle power descent, the top of descent (TOD), point A in figure 16-14, is determined by altitude, adjusted for wind.","cite":AFH+", Chapter 16, Descent Planning (jet airplanes)","dur":4,"say":"The Airplane Flying Handbook says the top of descent is determined by altitude, adjusted for wind. That passage is about jets, but the planning idea is the same."},
- F("afh-16-14-descent-profile.png","AFH, Figure 16-14. Typical descent profile.","Plan the top of descent","Point A is where you start down. Plan it ahead, so you're never chasing the airport."),
  F("phak-16-26b-climb-table.png","PHAK, Figure 11-26. Fuel time distance climb.","Check your POH","One more thing. Your P O H often has a time, distance, and fuel table for climb and descent, like this climb table from the handbook. If yours does, use it. Your navlog can account for that, too.",4.5)]
 E=LESSONS["fuel"]
 E[3:4]=[E[3],
