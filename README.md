@@ -2,19 +2,15 @@
 
 Posts approved items in `queue.json` at their scheduled time. Free: Instagram's API plus GitHub Actions.
 
-## One-time setup (about 30 minutes)
+## Setup
 
 1. The repo must stay **public** so Instagram can fetch the images.
-2. developers.facebook.com: create an app with the Instagram use case. Add @easynavlog as an Instagram tester,
-   accept the invite in Instagram, then generate an access token with the basic and content publish permissions.
-3. Repo > Settings > Secrets and variables > Actions: add `IG_TOKEN` (the token from step 2).
-4. GitHub > Settings > Developer settings > Fine-grained tokens: make one limited to this repo with
-   "Secrets: read and write". Add it as the secret `SECRETS_PAT`. It lets the token renew itself.
-   Note its expiry date; GitHub will email you before it lapses.
-5. Actions tab > Check setup > Run workflow. A green check means both secrets work.
-   (Token renewal cannot be tested until the Instagram token is 24 hours old.)
-
-Never commit either token to a file.
+2. Meta app "EasyNavLog Poster" (business portfolio Easynavlog LLC), Instagram API with Unified Login,
+   configuration "Posting only" (instagram_basic, instagram_content_publish). @easynavlog is an Instagram Tester.
+3. Generate the token there and save it as the repo secret `IG_TOKEN`. It is a system-user token that does not
+   expire. Never commit it to a file.
+4. Put the Instagram account ID in `ig_id.txt`.
+5. Actions tab > Check setup > Run workflow. A green check means it works.
 
 ## Queue format
 

@@ -3,7 +3,7 @@
 import json, os, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
-API = os.environ.get("IG_API", "https://graph.instagram.com/v25.0")
+API = os.environ.get("IG_API", "https://graph.facebook.com/v25.0")
 MAX_LATE = timedelta(hours=36)   # older than this is skipped, never posted late
 
 
@@ -19,6 +19,12 @@ def call(method, path, **params):
             return json.load(r)
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"{method} {path}: {e.code} {e.read().decode()[:500]}")
+
+
+def account_id():
+    """The Instagram account's numeric ID (not secret), kept in ig_id.txt."""
+    with open("ig_id.txt") as f:
+        return f.read().strip()
 
 
 def media_url(name):
@@ -86,7 +92,7 @@ def main():
             failed = True
             continue
         try:
-            user = user or call("GET", "me", fields="user_id")["user_id"]
+            user = user or account_id()
             # Never double post: look for the same caption already on the account.
             recent = call("GET", f"{user}/media", fields="caption,timestamp", limit=10).get("data", [])
             same = any(
