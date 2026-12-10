@@ -50,8 +50,10 @@
     "caption": "Which navlog does your program hand you?\n\nWe are adding school layouts as students send them in. Live now: Melbourne, Kalamazoo, Farmingdale, Daytona, Lafayette, Dubuque and Grand Forks. Layouts are named by city, with no school names or logos.\n\nDM us a photo of your blank form and we will build it. Tell us where you fly in the comments.\n\neasynavlog.com\n\n#collegiateaviation #flightschool #aviationstudent #studentpilot #futurepilot",
     "approved": true,
     "done": [
-      "instagram"
-    ]
+      "instagram",
+      "facebook"
+    ],
+    "status": "posted"
   },
   {
     "id": "2026-12-10-sheets",
