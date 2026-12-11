@@ -78,8 +78,10 @@
     "caption": "Your flight from the side, against the shelves.\n\nEasyNavLog shows Class B, C and D, restricted areas and MOAs along your route at your altitude. If you would rather stay under a shelf, it finds the altitude. If you would rather stay out of it, it finds the route.\n\nAdvisory only. You are still the pilot in command, and the chart and ATC win.\n\neasynavlog.com\n\n#airspace #vfr #studentpilot #flighttraining #checkride",
     "approved": true,
     "done": [
-      "instagram"
-    ]
+      "instagram",
+      "facebook"
+    ],
+    "status": "posted"
   },
   {
     "id": "2026-12-11-checkpoints",
