@@ -86,10 +86,10 @@ def page_token(page):
 
 
 def already_there(items, text_key, time_key, caption, due):
-    """Never double post: look for the same caption already published."""
+    """Never double post: look for the same caption published at or after the due time (a retry after a partial failure)."""
     return any(
         m.get(text_key, "").strip() == caption.strip()
-        and datetime.strptime(m[time_key], "%Y-%m-%dT%H:%M:%S%z") > due - timedelta(days=1)
+        and datetime.strptime(m[time_key], "%Y-%m-%dT%H:%M:%S%z") > due - timedelta(minutes=5)
         for m in items)
 
 
