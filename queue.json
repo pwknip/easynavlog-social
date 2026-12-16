@@ -204,8 +204,10 @@
     "caption": "TVMDC, in order.\n\nTrue course, apply wind correction to get true heading, apply variation to get magnetic heading, apply deviation to get the compass heading you actually fly.\n\nGoing from true toward magnetic: east is least (subtract), west is best (add).\n\nEasyNavLog shows every step for each leg so you can check your own math.\n\n#cfi #studentpilot #groundschool #flighttraining #privatepilot",
     "approved": true,
     "done": [
-      "instagram"
-    ]
+      "instagram",
+      "facebook"
+    ],
+    "status": "posted"
   },
   {
     "id": "2026-12-16-reel-four-forms",
