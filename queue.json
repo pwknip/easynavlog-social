@@ -386,8 +386,10 @@
     "caption": "The 1-2-3 rule for IFR alternates (14 CFR 91.169).\n\n1: look at the forecast from one hour before to one hour after your ETA.\n2: ceiling less than 2,000 feet above the airport elevation.\n3: visibility less than 3 statute miles.\n\nIf either is forecast, you need an alternate.\n\n#cfii #instrumentrating #ifr #groundschool #studentpilot",
     "approved": true,
     "done": [
-      "instagram"
-    ]
+      "instagram",
+      "facebook"
+    ],
+    "status": "posted"
   },
   {
     "id": "2026-12-24-reel-plan-eta",
