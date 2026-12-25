@@ -414,8 +414,10 @@
     "caption": "METARs, TAFs, SIGMETs, G-AIRMETs, PIREPs and TFRs on the map, matched to your ETAs along the route.\n\nSources: NWS and NOAA, plus the FAA data cycle for airports and charts. Always get an official briefing before flight.\n\neasynavlog.com\n\n#flighttraining #studentpilot #aviationweather #aviationstudent #crosscountry",
     "approved": true,
     "done": [
-      "instagram"
-    ]
+      "instagram",
+      "facebook"
+    ],
+    "status": "posted"
   },
   {
     "id": "2026-12-26-lesson",
