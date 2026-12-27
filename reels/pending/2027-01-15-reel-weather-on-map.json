@@ -1,0 +1,43 @@
+{
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "seed": 64,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Built by a CFI.",
+   "sub": "So it plans like one.",
+   "dur": 3.0,
+   "say": "[thoughtful] Built by a flight instructor, so it plans like one."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/weather.png",
+   "caption": "Weather hazards drawn on the map.",
+   "dur": 5.4,
+   "say": "Weather forecasts matched to your arrival times, with hazards drawn right on the map."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/airspace.png",
+   "caption": "Then check what you will fly through.",
+   "dur": 4.4,
+   "say": "[pause] Then look at the airspace you'll fly through."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Always get an official briefing",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.8,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. And always get an official briefing."
+  }
+ ],
+ "out": "media/2027-01-15-reel-weather-on-map.mp4"
+}

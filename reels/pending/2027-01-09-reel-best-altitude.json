@@ -1,0 +1,43 @@
+{
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "seed": 52,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Which altitude is best today?",
+   "sub": "Let the winds aloft decide.",
+   "dur": 3.0,
+   "say": "[question] Which altitude is actually best today?"
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/airspace.png",
+   "caption": "Compare altitudes using winds aloft.",
+   "dur": 5.4,
+   "say": "Easy nav log compares altitudes using the winds aloft, so you can see what each one costs you."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/windtriangle.png",
+   "caption": "Every leg worked at the altitude you pick.",
+   "dur": 4.6,
+   "say": "[pause] Then it works every leg at the altitude you choose."
+  },
+  {
+   "kind": "end",
+   "text": "Plan it.\nCheck it.\nFly it.",
+   "sub": "Free to start",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.8,
+   "say": "[warm, helpful] Plan it. Check it. Fly it. It's free to start at easy nav log dot com."
+  }
+ ],
+ "out": "media/2027-01-09-reel-best-altitude.mp4"
+}

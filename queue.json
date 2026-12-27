@@ -596,12 +596,39 @@
     "approved": true
   },
   {
+    "id": "2027-01-09-reel-best-altitude",
+    "publish_at": "2027-01-09T12:30:00-05:00",
+    "files": [
+      "2027-01-09-reel-best-altitude.mp4"
+    ],
+    "caption": "Which altitude is best today?\n\nEasyNavLog compares altitudes using winds aloft, then works every leg at the altitude you pick so you can check the numbers against your own E6B.\n\nSample flight, not for navigation.\n\neasynavlog.com\n\n#vfr #crosscountry #studentpilot #flighttraining #pilotlife",
+    "approved": true
+  },
+  {
+    "id": "2027-01-10-reel-toc-tod",
+    "publish_at": "2027-01-10T12:30:00-05:00",
+    "files": [
+      "2027-01-10-reel-toc-tod.mp4"
+    ],
+    "caption": "Top of climb and top of descent, right on your navlog.\n\nEasyNavLog adds them as checkpoints, so every leg is worked the way you would plan it by hand.\n\nSample flight, not for navigation.\n\neasynavlog.com\n\n#navlog #studentpilot #flighttraining #crosscountry #aviationstudent",
+    "approved": true
+  },
+  {
     "id": "2027-01-10-lesson",
     "publish_at": "2027-01-10T19:30:00-05:00",
     "files": [
       "2027-01-10-lesson.jpg"
     ],
     "caption": "A time check that works in flight.\n\nGroundspeed divided by 10 gives you the miles covered in six minutes. At 110 knots groundspeed, that is 11 miles every six minutes, or about 2 miles per minute.\n\nIf your next checkpoint is not showing up when the clock says it should, that is your cue to recheck your heading and your groundspeed, not to keep hoping.\n\n#cfi #studentpilot #crosscountry #flighttraining #pilotlife",
+    "approved": true
+  },
+  {
+    "id": "2027-01-11-reel-save-reverse-share",
+    "publish_at": "2027-01-11T12:30:00-05:00",
+    "files": [
+      "2027-01-11-reel-save-reverse-share.mp4"
+    ],
+    "caption": "Reverse a route in one tap.\n\nSave your aircraft, waypoints and flights, and share a flight by link with your instructor or your crew.\n\neasynavlog.com\n\n#studentpilot #flighttraining #crosscountry #pilotlife #aviationstudent",
     "approved": true
   },
   {
@@ -614,12 +641,48 @@
     "approved": true
   },
   {
+    "id": "2027-01-12-reel-seven-cities",
+    "publish_at": "2027-01-12T12:30:00-05:00",
+    "files": [
+      "2027-01-12-reel-seven-cities.mp4"
+    ],
+    "caption": "Seven school navlog layouts, and counting.\n\nMelbourne, Kalamazoo, Farmingdale, Daytona, Lafayette, Dubuque and Grand Forks. Layouts are named by city, with no school names or logos.\n\nDon't see yours? DM us a photo of your blank form and we will build it.\n\neasynavlog.com\n\n#collegiateaviation #flightschool #studentpilot #aviationstudent #flighttraining",
+    "approved": true
+  },
+  {
+    "id": "2027-01-13-reel-send-form-photo",
+    "publish_at": "2027-01-13T12:30:00-05:00",
+    "files": [
+      "2027-01-13-reel-send-form-photo.mp4"
+    ],
+    "caption": "Don't see your school's navlog yet?\n\nSend us a photo of your blank form and we will build the layout. Layouts are named by city, with no school names or logos.\n\nSchool layouts are part of Pro, with a 14 day free trial.\n\neasynavlog.com\n\n#flightschool #collegiateaviation #studentpilot #aviationstudent #flighttraining",
+    "approved": true
+  },
+  {
     "id": "2027-01-13-wind",
     "publish_at": "2027-01-13T19:30:00-05:00",
     "files": [
       "2027-01-13-wind.jpg"
     ],
     "caption": "The wind triangle, worked for every leg.\n\nTrue course, wind aloft, wind correction, true heading, variation, magnetic heading, ground speed, time and fuel, in the same order you would work it on an E6B, so you can check it against your own math.\n\nThis is one sample leg from the how-it-works walkthrough.\n\neasynavlog.com\n\n#groundschool #studentpilot #flighttraining #privatepilot #cfi",
+    "approved": true
+  },
+  {
+    "id": "2027-01-14-reel-free-trial-layouts",
+    "publish_at": "2027-01-14T12:30:00-05:00",
+    "files": [
+      "2027-01-14-reel-free-trial-layouts.mp4"
+    ],
+    "caption": "Free to start.\n\nStandard navlogs are free, no account needed to try. School layouts are part of Pro, with a 14 day free trial.\n\nSample flight, not for navigation.\n\neasynavlog.com\n\n#navlog #studentpilot #flighttraining #flightschool #aviationstudent",
+    "approved": true
+  },
+  {
+    "id": "2027-01-15-reel-weather-on-map",
+    "publish_at": "2027-01-15T12:30:00-05:00",
+    "files": [
+      "2027-01-15-reel-weather-on-map.mp4"
+    ],
+    "caption": "Built by a CFI.\n\nEasyNavLog matches forecasts to your ETAs and draws weather hazards on the map. This is a sample weather page. Always get an official briefing before flight.\n\neasynavlog.com\n\n#aviationweather #cfi #studentpilot #flighttraining #crosscountry",
     "approved": true
   }
 ]

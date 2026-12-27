@@ -1,0 +1,43 @@
+{
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "seed": 58,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Seven layouts, and counting.",
+   "sub": "Named by city.",
+   "dur": 3.0,
+   "say": "[thoughtful] Seven navlog layouts, and counting."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/four-forms.png",
+   "caption": "Melbourne, Kalamazoo, Farmingdale, Daytona, Lafayette, Dubuque, Grand Forks.",
+   "dur": 6.0,
+   "say": "Melbourne, Kalamazoo, Farmingdale, Daytona, Lafayette, Dubuque, and Grand Forks."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/four-forms.png",
+   "caption": "Same flight, in the form your program hands out.",
+   "dur": 4.2,
+   "say": "[pause] Same flight, in the columns your program hands out."
+  },
+  {
+   "kind": "end",
+   "text": "Not yours?\nSend it.",
+   "sub": "We build layouts for classes that ask",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.8,
+   "say": "[warm, helpful] Not yours? Send us a photo of your blank form, and we'll build it. Easy nav log dot com."
+  }
+ ],
+ "out": "media/2027-01-12-reel-seven-cities.mp4"
+}

@@ -1,0 +1,49 @@
+{
+ "voice": {
+  "id": "PStJ2DzQnh8zxG5PDf1s",
+  "name": "Lyan",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.74
+ },
+ "style": "bright",
+ "seed": 60,
+ "scenes": [
+  {
+   "kind": "text",
+   "text": "Your school's form isn't here yet?",
+   "sub": "We can fix that.",
+   "dur": 3.0,
+   "say": "[question] Don't see your school's navlog yet?"
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/four-forms.png",
+   "caption": "Photograph your blank form.",
+   "dur": 5.0,
+   "say": "Take a photo of your blank form, and send it to us."
+  },
+  {
+   "kind": "shot",
+   "image": "reel_assets/sheet-melbourne.webp",
+   "caption": "We build the layout.",
+   "dur": 5.0,
+   "say": "[pause] We build the layout, and your flight fills it in.",
+   "crop": [
+    0,
+    0,
+    2112,
+    1150
+   ]
+  },
+  {
+   "kind": "end",
+   "text": "Send us\nyour form.",
+   "sub": "We build layouts for classes that ask",
+   "fine": "Sample flight. A planning aid, not for navigation. Verify with your POH, charts and an official briefing.",
+   "dur": 3.8,
+   "say": "[warm, helpful] Send us your form, and we'll take it from there. Easy nav log dot com."
+  }
+ ],
+ "out": "media/2027-01-13-reel-send-form-photo.mp4"
+}
