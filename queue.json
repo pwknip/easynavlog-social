@@ -498,8 +498,10 @@
     "caption": "Your magnetic heading is 060. What do you steer by the compass?\n\nAnswer: 057 on the example card from the handbook. Deviation is different for every airplane and changes with heading, so use the card in yours.\n\nSave this for your next ground lesson, or send it to a classmate. Study aid only. Train with your CFI. \n\n#studentpilot #flighttraining #navigation #privatepilot #checkride",
     "approved": true,
     "done": [
-      "instagram"
-    ]
+      "instagram",
+      "facebook"
+    ],
+    "status": "posted"
   },
   {
     "id": "2026-12-30-lesson",
