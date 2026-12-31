@@ -512,8 +512,10 @@
     "caption": "Cruising altitudes, by magnetic course.\n\nIFR (14 CFR 91.179): course 0 to 179, odd thousands. Course 180 to 359, even thousands.\n\nVFR (14 CFR 91.159), more than 3,000 feet above the surface: course 0 to 179, odd thousands plus 500. Course 180 to 359, even thousands plus 500.\n\nUse the magnetic course, not the heading.\n\n#cfi #studentpilot #groundschool #flighttraining #privatepilot",
     "approved": true,
     "done": [
-      "instagram"
-    ]
+      "instagram",
+      "facebook"
+    ],
+    "status": "posted"
   },
   {
     "id": "2026-12-31-reel-plan-order",
