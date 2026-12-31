@@ -526,8 +526,10 @@
     "caption": "True course, wind, variation, deviation. What order do you apply them in?\n\nAnswer: wind first, then variation, then deviation. TC to TH to MH to CH, the same order as every navlog.\n\nSave this for your next ground lesson, or send it to a classmate. Study aid only. Train with your CFI. \n\n#studentpilot #flighttraining #navigation #privatepilot #checkride",
     "approved": true,
     "done": [
-      "instagram"
-    ]
+      "instagram",
+      "facebook"
+    ],
+    "status": "posted"
   },
   {
     "id": "2026-12-31-product",
